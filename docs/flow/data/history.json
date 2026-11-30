@@ -14,11 +14,11 @@
   "contract": "170P 04/12/2026",
   "contract_mid": 4.125,
   "status": "open",
-  "last_price": 170.75,
-  "return_pct": 0.0,
+  "last_price": 170.9,
+  "return_pct": -0.09,
   "exit_price": null,
   "exit_utc": null,
-  "days": 0
+  "days": 1
  },
  {
   "id": "NVDA-intraday-2026-11-30T14:45:51Z",
