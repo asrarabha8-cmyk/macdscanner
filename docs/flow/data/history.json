@@ -1,5 +1,26 @@
 [
  {
+  "id": "NVDA-intraday-2026-11-30T14:45:51Z",
+  "ticker": "NVDA",
+  "mode": "intraday",
+  "direction": "bull",
+  "source": "scan",
+  "time_utc": "2026-11-30T14:45:51Z",
+  "score": 70,
+  "entry": 148.73,
+  "stop": 148.2838,
+  "target": 150.0,
+  "rr": 2.8463,
+  "contract": "149C 30/11/2026",
+  "contract_mid": 2.21,
+  "status": "open",
+  "last_price": 148.73,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "GOOGL-intraday-2026-11-18T15:51:20Z",
   "ticker": "GOOGL",
   "mode": "intraday",
