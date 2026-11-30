@@ -5,10 +5,7 @@ on:
   repository_dispatch:
     types: [smc]
   # GitHub's own schedule replaces the Claude scheduled task (saves Claude usage).
-  schedule:
-    # إغلاقات شموع 4 ساعات للسوق الأمريكي (UTC)
-    - cron: "33 17 * * 1-5"
-    - cron: "23 22 * * 1-5"
+  # Started by relay.yml (GitHub's own schedule ran 6-9 hours late).
   workflow_dispatch:        # تشغيل يدوي من زر في GitHub
 
 jobs:
