@@ -13,11 +13,11 @@
   "rr": 11.3283,
   "contract": "170P 04/12/2026",
   "contract_mid": 4.125,
-  "status": "open",
-  "last_price": 170.9,
-  "return_pct": -0.09,
-  "exit_price": null,
-  "exit_utc": null,
+  "status": "stop",
+  "last_price": 172.1403,
+  "return_pct": -0.81,
+  "exit_price": 172.1403,
+  "exit_utc": "2026-11-30T18:15:00Z",
   "days": 1
  },
  {
