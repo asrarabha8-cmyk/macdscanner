@@ -1,5 +1,26 @@
 [
  {
+  "id": "PLTR-intraday-2026-11-30T16:46:02Z",
+  "ticker": "PLTR",
+  "mode": "intraday",
+  "direction": "bear",
+  "source": "scan",
+  "time_utc": "2026-11-30T16:46:02Z",
+  "score": 74,
+  "entry": 170.75,
+  "stop": 172.1403,
+  "target": 155.0,
+  "rr": 11.3283,
+  "contract": "170P 04/12/2026",
+  "contract_mid": 4.125,
+  "status": "open",
+  "last_price": 170.75,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "NVDA-intraday-2026-11-30T14:45:51Z",
   "ticker": "NVDA",
   "mode": "intraday",
