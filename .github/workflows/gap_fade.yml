@@ -3,8 +3,7 @@
 name: Gap Fade Watch
 
 on:
-  schedule:
-    - cron: "47 22 * * 1-5"   # بعد إغلاق السوق الأمريكي
+  # Started by relay.yml (GitHub's own schedule ran 6-9 hours late).
   workflow_dispatch: {}
 
 permissions:

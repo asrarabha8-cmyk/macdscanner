@@ -4,11 +4,7 @@ on:
   # GitHub's own schedule replaces the Claude scheduled task (saves Claude usage). Re-saved by owner so the schedule runs.
   # Several start times cover GitHub's delays and daylight saving; the script waits until
   # 9:45 New York, skips a day it already handled, and stops if it is too late.
-  schedule:
-    - cron: "7 13 * * 1-5"
-    - cron: "37 13 * * 1-5"
-    - cron: "7 14 * * 1-5"
-    - cron: "27 14 * * 1-5"
+  # Started by relay.yml (GitHub's own schedule ran 6-9 hours late).
   repository_dispatch:
     types: [spy_orb]
   workflow_dispatch:

@@ -5,9 +5,7 @@ name: Flow Scan
 
 on:
   # جدولة GitHub نفسها بدل مهمة Claude (توفيرًا للاستهلاك). السكربت يتجاهل أي تشغيل خارج الجلسة.
-  schedule:
-    - cron: "41 13-20 * * 1-5"     # intraday كل ساعة
-    - cron: "35 19,20 * * 1-5"     # swing قرب الإغلاق (صيفي/شتوي)
+  # Started by relay.yml (GitHub's own schedule ran 6-9 hours late).
   repository_dispatch:
     types: [flow_scan]   # client_payload: {mode: intraday|swing}
   workflow_dispatch:
