@@ -26,17 +26,17 @@ jobs:
           dow=$(TZ=America/New_York date +%u)   # 1=Mon .. 7=Sun
           hm=$(TZ=America/New_York date +%H%M); hm=$((10#$hm))
           echo "New York time $(TZ=America/New_York date '+%a %H:%M')"
-          start() { echo "start $*"; gh workflow run "$@" -R "$REPO" || echo "failed: $*"; }
+          start() { wf=$1; shift; echo "start $wf $*"; gh api -X POST "repos/$REPO/actions/workflows/$wf/dispatches" -f ref=main "$@" || echo "failed: $wf"; }
           win() { [ "$hm" -ge "$1" ] && [ "$hm" -lt "$2" ]; }
           [ "$dow" -le 5 ] || { echo "weekend"; exit 0; }
           # SPY 0DTE: two tries before the open; the script waits until 9:45 and skips a handled day.
           if win 900 915 || win 915 930; then start spy_orb_0dte.yml; fi
           # Flow Scan intraday: once an hour, 9:45-15:45.
           for h in 945 1045 1145 1245 1345 1445 1545; do
-            if win $h $((h + 15)); then start flow_scan.yml -f mode=intraday; fi
+            if win $h $((h + 15)); then start flow_scan.yml -f 'inputs[mode]=intraday'; fi
           done
           # Flow Scan swing: near the close.
-          if win 1530 1545; then start flow_scan.yml -f mode=swing; fi
+          if win 1530 1545; then start flow_scan.yml -f 'inputs[mode]=swing'; fi
           # SMC Breakout: 4-hour candle close and after the daily close.
           if win 1230 1245 || win 1620 1635; then start smc-scanner.yml; fi
           # Gap Fade Watch: after the daily data is published.
