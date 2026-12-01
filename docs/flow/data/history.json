@@ -13,12 +13,12 @@
   "rr": 3.2573,
   "contract": "61C 04/12/2026",
   "contract_mid": 1.185,
-  "status": "open",
-  "last_price": 61.4,
-  "return_pct": 0.0,
-  "exit_price": null,
-  "exit_utc": null,
-  "days": 0
+  "status": "stop",
+  "last_price": 61.2158,
+  "return_pct": -0.3,
+  "exit_price": 61.2158,
+  "exit_utc": "2026-12-01T17:05:00Z",
+  "days": 1
  },
  {
   "id": "AVGO-intraday-2026-12-01T16:46:07Z",
@@ -35,11 +35,11 @@
   "contract": "342.5C 02/12/2026",
   "contract_mid": 4.325,
   "status": "open",
-  "last_price": 341.74,
-  "return_pct": 0.0,
+  "last_price": 343.65,
+  "return_pct": 0.56,
   "exit_price": null,
   "exit_utc": null,
-  "days": 0
+  "days": 1
  },
  {
   "id": "PLTR-intraday-2026-11-30T16:46:02Z",
