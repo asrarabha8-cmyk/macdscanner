@@ -1,5 +1,26 @@
 [
  {
+  "id": "META-intraday-2026-12-01T19:46:02Z",
+  "ticker": "META",
+  "mode": "intraday",
+  "direction": "bull",
+  "source": "scan",
+  "time_utc": "2026-12-01T19:46:02Z",
+  "score": 76,
+  "entry": 650.1,
+  "stop": 646.7101,
+  "target": 670.0,
+  "rr": 5.8704,
+  "contract": "650C 02/12/2026",
+  "contract_mid": 6.425,
+  "status": "open",
+  "last_price": 650.1,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "NFLX-intraday-2026-12-01T16:46:10Z",
   "ticker": "NFLX",
   "mode": "intraday",
@@ -35,8 +56,8 @@
   "contract": "342.5C 02/12/2026",
   "contract_mid": 4.325,
   "status": "open",
-  "last_price": 343.845,
-  "return_pct": 0.62,
+  "last_price": 344.11,
+  "return_pct": 0.69,
   "exit_price": null,
   "exit_utc": null,
   "days": 1
