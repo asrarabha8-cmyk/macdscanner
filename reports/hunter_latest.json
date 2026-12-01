@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-28T13:06:09+00:00",
- "cycle": "2026-11",
- "universe_size": 3562,
- "stage1_candidates": 1078,
- "stage2_evaluated": 297,
+ "generated_at": "2026-12-01T22:16:51+00:00",
+ "cycle": "2026-12",
+ "universe_size": 3592,
+ "stage1_candidates": 1088,
+ "stage2_evaluated": 298,
  "shortlist_size": 25,
  "thresholds": {
   "min_dollar_volume": 5000000,
@@ -26,13 +26,13 @@
  "shortlist": [
   {
    "ticker": "RMBS",
-   "price": 73.41,
+   "price": 79.14,
    "high52": 170.66,
-   "drawdown": 0.57,
-   "dollar_vol": 182003937,
+   "drawdown": 0.536,
+   "dollar_vol": 180079242,
    "name": "Rambus, Inc.",
    "sector": "Technology",
-   "market_cap": 7861916672,
+   "market_cap": 8475576320,
    "dilution": -0.0064,
    "gate_flags": [],
    "gate_pass": true,
@@ -55,7 +55,52 @@
    "fwd_eps": 3.88,
    "hist_pe_3y": 32.5,
    "fair_value": 126.35,
-   "gap_pct": 0.721,
+   "gap_pct": 0.597,
+   "auto_score": 2.0,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
+  },
+  {
+   "ticker": "ASML",
+   "price": 1332.5,
+   "high52": 1984.25,
+   "drawdown": 0.328,
+   "dollar_vol": 2557593827,
+   "name": "ASML Holding N.V. - New York Re",
+   "sector": "Technology",
+   "market_cap": 513569128448,
+   "dilution": 0.0,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.1558,
+   "rev_growth_streak": 2,
+   "gross_margin": 0.5745,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +16% بهامش 57% — 2/3 فترة سنوي"
+   ],
+   "net_cash": 6067900000,
+   "fcf_quarter": 11350400000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 63.97,
+   "hist_pe_3y": 32.8,
+   "fair_value": 2099.88,
+   "gap_pct": 0.576,
    "auto_score": 2.0,
    "manual_pending": [
     "١ المشكلة",
@@ -71,13 +116,13 @@
   },
   {
    "ticker": "LRCX",
-   "price": 192.69,
+   "price": 207.14,
    "high52": 432.87,
-   "drawdown": 0.555,
-   "dollar_vol": 2896566299,
+   "drawdown": 0.521,
+   "dollar_vol": 2917597680,
    "name": "Lam Research Corporation",
    "sector": "Technology",
-   "market_cap": 240702750720,
+   "market_cap": 258753265664,
    "dilution": 0.0002,
    "gate_flags": [],
    "gate_pass": true,
@@ -100,52 +145,7 @@
    "fwd_eps": 12.27,
    "hist_pe_3y": 26.4,
    "fair_value": 323.48,
-   "gap_pct": 0.679,
-   "auto_score": 2.0,
-   "manual_pending": [
-    "١ المشكلة",
-    "٢ لماذا الآن",
-    "٥ السور"
-   ],
-   "needs_web_check": [
-    "تأخير إيداع",
-    "ضعف رقابي",
-    "استمرارية المنشأة"
-   ],
-   "notes": []
-  },
-  {
-   "ticker": "ASML",
-   "price": 1325.82,
-   "high52": 1984.25,
-   "drawdown": 0.332,
-   "dollar_vol": 2548020330,
-   "name": "ASML Holding N.V. - New York Re",
-   "sector": "Technology",
-   "market_cap": 510994513920,
-   "dilution": 0.0,
-   "gate_flags": [],
-   "gate_pass": true,
-   "growth_basis": "سنوي",
-   "growth_points": 3,
-   "rev_growth_last": 0.1558,
-   "rev_growth_streak": 2,
-   "gross_margin": 0.5745,
-   "q3_score": 1.0,
-   "q3_why": [
-    "نمو +16% بهامش 57% — 2/3 فترة سنوي"
-   ],
-   "net_cash": 6067900000,
-   "fcf_quarter": 11350400000,
-   "runway_quarters": 99,
-   "q4_score": 1.0,
-   "q4_why": [
-    "صافي نقد موجب، تدفق حر موجب"
-   ],
-   "fwd_eps": 63.4,
-   "hist_pe_3y": 32.8,
-   "fair_value": 2081.05,
-   "gap_pct": 0.57,
+   "gap_pct": 0.562,
    "auto_score": 2.0,
    "manual_pending": [
     "١ المشكلة",
@@ -161,13 +161,13 @@
   },
   {
    "ticker": "EVR",
-   "price": 293.69,
+   "price": 301.9,
    "high52": 378.83,
-   "drawdown": 0.225,
-   "dollar_vol": 140741811,
+   "drawdown": 0.203,
+   "dollar_vol": 141905026,
    "name": "Evercore Inc.",
    "sector": "Financial Services",
-   "market_cap": 11154569216,
+   "market_cap": 11466391552,
    "dilution": -0.0142,
    "gate_flags": [],
    "gate_pass": true,
@@ -190,7 +190,7 @@
    "fwd_eps": 21.38,
    "hist_pe_3y": 18.7,
    "fair_value": 400.04,
-   "gap_pct": 0.362,
+   "gap_pct": 0.325,
    "auto_score": 2.0,
    "manual_pending": [
     "١ المشكلة",
@@ -206,13 +206,13 @@
   },
   {
    "ticker": "KGC",
-   "price": 19.69,
+   "price": 19.48,
    "high52": 37.84,
-   "drawdown": 0.48,
-   "dollar_vol": 193202501,
+   "drawdown": 0.485,
+   "dollar_vol": 191178495,
    "name": "Kinross Gold Corporation",
    "sector": "Basic Materials",
-   "market_cap": 23195572224,
+   "market_cap": 22948182016,
    "dilution": -0.0182,
    "gate_flags": [],
    "gate_pass": true,
@@ -235,7 +235,7 @@
    "fwd_eps": 2.58,
    "hist_pe_3y": 9.8,
    "fair_value": 25.11,
-   "gap_pct": 0.275,
+   "gap_pct": 0.289,
    "auto_score": 2.0,
    "manual_pending": [
     "١ المشكلة",
@@ -251,13 +251,13 @@
   },
   {
    "ticker": "AU",
-   "price": 82.02,
+   "price": 78.33,
    "high52": 122.71,
-   "drawdown": 0.332,
-   "dollar_vol": 229580951,
+   "drawdown": 0.362,
+   "dollar_vol": 229522016,
    "name": "AngloGold Ashanti PLC",
    "sector": "Basic Materials",
-   "market_cap": 41492504576,
+   "market_cap": 39625797632,
    "dilution": 0.0015,
    "gate_flags": [],
    "gate_pass": true,
@@ -280,7 +280,7 @@
    "fwd_eps": 9.03,
    "hist_pe_3y": 10.4,
    "fair_value": 93.48,
-   "gap_pct": 0.14,
+   "gap_pct": 0.193,
    "auto_score": 2.0,
    "manual_pending": [
     "١ المشكلة",
@@ -296,13 +296,13 @@
   },
   {
    "ticker": "NEM",
-   "price": 106.87,
+   "price": 106.07,
    "high52": 134.51,
-   "drawdown": 0.205,
-   "dollar_vol": 779575798,
+   "drawdown": 0.211,
+   "dollar_vol": 777035957,
    "name": "Newmont Corporation",
    "sector": "Basic Materials",
-   "market_cap": 111058583552,
+   "market_cap": 110227226624,
    "dilution": -0.0358,
    "gate_flags": [],
    "gate_pass": true,
@@ -325,7 +325,7 @@
    "fwd_eps": 9.94,
    "hist_pe_3y": 11.1,
    "fair_value": 110.0,
-   "gap_pct": 0.029,
+   "gap_pct": 0.037,
    "auto_score": 2.0,
    "manual_pending": [
     "١ المشكلة",
@@ -341,13 +341,13 @@
   },
   {
    "ticker": "AEM",
-   "price": 173.3,
+   "price": 169.61,
    "high52": 251.01,
-   "drawdown": 0.31,
-   "dollar_vol": 366161144,
+   "drawdown": 0.324,
+   "dollar_vol": 365671520,
    "name": "Agnico Eagle Mines Limited",
    "sector": "Basic Materials",
-   "market_cap": 87611211776,
+   "market_cap": 85745737728,
    "dilution": 0.011,
    "gate_flags": [],
    "gate_pass": true,
@@ -370,7 +370,7 @@
    "fwd_eps": 11.51,
    "hist_pe_3y": 14.9,
    "fair_value": 171.35,
-   "gap_pct": -0.011,
+   "gap_pct": 0.01,
    "auto_score": 2.0,
    "manual_pending": [
     "١ المشكلة",
@@ -386,13 +386,13 @@
   },
   {
    "ticker": "MU",
-   "price": 646.95,
+   "price": 731.58,
    "high52": 1213.18,
-   "drawdown": 0.467,
-   "dollar_vol": 26069140614,
+   "drawdown": 0.397,
+   "dollar_vol": 26006070274,
    "name": "Micron Technology, Inc.",
    "sector": "Technology",
-   "market_cap": 734245748736,
+   "market_cap": 830295244800,
    "dilution": 0.0044,
    "gate_flags": [],
    "gate_pass": true,
@@ -434,13 +434,13 @@
   },
   {
    "ticker": "TSM",
-   "price": 353.34,
+   "price": 378.32,
    "high52": 485.8,
-   "drawdown": 0.273,
-   "dollar_vol": 5496725522,
+   "drawdown": 0.221,
+   "dollar_vol": 5547290306,
    "name": "Taiwan Semiconductor Manufactur",
    "sector": "Technology",
-   "market_cap": 1832588279808,
+   "market_cap": 1962146529280,
    "dilution": -0.0,
    "gate_flags": [],
    "gate_pass": true,
@@ -480,61 +480,14 @@
    ]
   },
   {
-   "ticker": "CRWD",
-   "price": 217.2,
-   "high52": 278.86,
-   "drawdown": 0.221,
-   "dollar_vol": 2483513628,
-   "name": "CrowdStrike Holdings, Inc.",
-   "sector": "Technology",
-   "market_cap": 223845564416,
-   "dilution": 0.0154,
-   "gate_flags": [],
-   "gate_pass": true,
-   "growth_basis": "سنوي",
-   "growth_points": 3,
-   "rev_growth_last": 0.2171,
-   "rev_growth_streak": 3,
-   "gross_margin": 0.7457,
-   "q3_score": 1.0,
-   "q3_why": [
-    "نمو +22% بهامش 75% — 3/3 فترة سنوي"
-   ],
-   "net_cash": 4193668000,
-   "fcf_quarter": 376336000,
-   "runway_quarters": 99,
-   "q4_score": 1.0,
-   "q4_why": [
-    "صافي نقد موجب، تدفق حر موجب"
-   ],
-   "fwd_eps": 1.65,
-   "hist_pe_3y": null,
-   "fair_value": null,
-   "gap_pct": null,
-   "auto_score": 2.0,
-   "manual_pending": [
-    "١ المشكلة",
-    "٢ لماذا الآن",
-    "٥ السور"
-   ],
-   "needs_web_check": [
-    "تأخير إيداع",
-    "ضعف رقابي",
-    "استمرارية المنشأة"
-   ],
-   "notes": [
-    "لا مرساة تقييم — EPS آجل سالب أو مضاعف تاريخي غير مستقر"
-   ]
-  },
-  {
    "ticker": "SHOP",
-   "price": 141.78,
+   "price": 140.88,
    "high52": 179.22,
-   "drawdown": 0.209,
-   "dollar_vol": 1337902979,
+   "drawdown": 0.214,
+   "dollar_vol": 1356529996,
    "name": "Shopify Inc.",
    "sector": "Technology",
-   "market_cap": 182403088384,
+   "market_cap": 181245231104,
    "dilution": -0.0134,
    "gate_flags": [],
    "gate_pass": true,
@@ -574,14 +527,61 @@
    ]
   },
   {
+   "ticker": "ARM",
+   "price": 179.48,
+   "high52": 439.46,
+   "drawdown": 0.592,
+   "dollar_vol": 1339681596,
+   "name": "Arm Holdings plc",
+   "sector": "Technology",
+   "market_cap": 192043597824,
+   "dilution": 0.0075,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.2279,
+   "rev_growth_streak": 3,
+   "gross_margin": 0.9709,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +23% بهامش 97% — 3/3 فترة سنوي"
+   ],
+   "net_cash": 2751000000,
+   "fcf_quarter": 130000000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 3.09,
+   "hist_pe_3y": null,
+   "fair_value": null,
+   "gap_pct": null,
+   "auto_score": 2.0,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": [
+    "لا مرساة تقييم — EPS آجل سالب أو مضاعف تاريخي غير مستقر"
+   ]
+  },
+  {
    "ticker": "ALAB",
-   "price": 206.84,
+   "price": 226.33,
    "high52": 483.02,
-   "drawdown": 0.572,
-   "dollar_vol": 1283002185,
+   "drawdown": 0.531,
+   "dollar_vol": 1270992453,
    "name": "Astera Labs, Inc.",
    "sector": "Technology",
-   "market_cap": 36151926784,
+   "market_cap": 39558426624,
    "dilution": 0.0268,
    "gate_flags": [],
    "gate_pass": true,
@@ -621,61 +621,14 @@
    ]
   },
   {
-   "ticker": "MPWR",
-   "price": 1265.02,
-   "high52": 1684.83,
-   "drawdown": 0.249,
-   "dollar_vol": 1146712274,
-   "name": "Monolithic Power Systems, Inc.",
-   "sector": "Technology",
-   "market_cap": 61692497920,
-   "dilution": 0.0017,
-   "gate_flags": [],
-   "gate_pass": true,
-   "growth_basis": "سنوي",
-   "growth_points": 3,
-   "rev_growth_last": 0.2643,
-   "rev_growth_streak": 2,
-   "gross_margin": 0.5535,
-   "q3_score": 1.0,
-   "q3_why": [
-    "نمو +26% بهامش 55% — 2/3 فترة سنوي"
-   ],
-   "net_cash": 539173000,
-   "fcf_quarter": 220578000,
-   "runway_quarters": 99,
-   "q4_score": 1.0,
-   "q4_why": [
-    "صافي نقد موجب، تدفق حر موجب"
-   ],
-   "fwd_eps": 46.65,
-   "hist_pe_3y": null,
-   "fair_value": null,
-   "gap_pct": null,
-   "auto_score": 2.0,
-   "manual_pending": [
-    "١ المشكلة",
-    "٢ لماذا الآن",
-    "٥ السور"
-   ],
-   "needs_web_check": [
-    "تأخير إيداع",
-    "ضعف رقابي",
-    "استمرارية المنشأة"
-   ],
-   "notes": [
-    "لا مرساة تقييم — EPS آجل سالب أو مضاعف تاريخي غير مستقر"
-   ]
-  },
-  {
    "ticker": "ISRG",
-   "price": 430.18,
+   "price": 416.49,
    "high52": 592.85,
-   "drawdown": 0.274,
-   "dollar_vol": 1004773719,
+   "drawdown": 0.297,
+   "dollar_vol": 1020589217,
    "name": "Intuitive Surgical, Inc.",
    "sector": "Healthcare",
-   "market_cap": 149119188992,
+   "market_cap": 144373628928,
    "dilution": -0.0051,
    "gate_flags": [],
    "gate_pass": true,
@@ -716,13 +669,13 @@
   },
   {
    "ticker": "DASH",
-   "price": 167.9,
+   "price": 169.16,
    "high52": 236.93,
-   "drawdown": 0.291,
-   "dollar_vol": 873727359,
+   "drawdown": 0.286,
+   "dollar_vol": 872640981,
    "name": "DoorDash, Inc.",
    "sector": "Consumer Cyclical",
-   "market_cap": 73200418816,
+   "market_cap": 73749757952,
    "dilution": 0.0039,
    "gate_flags": [],
    "gate_pass": true,
@@ -763,13 +716,13 @@
   },
   {
    "ticker": "MDB",
-   "price": 320.12,
+   "price": 336.0,
    "high52": 472.29,
-   "drawdown": 0.322,
-   "dollar_vol": 719438815,
+   "drawdown": 0.289,
+   "dollar_vol": 711998809,
    "name": "MongoDB, Inc.",
    "sector": "Technology",
-   "market_cap": 25747867648,
+   "market_cap": 27025127424,
    "dilution": -0.0089,
    "gate_flags": [],
    "gate_pass": true,
@@ -810,13 +763,13 @@
   },
   {
    "ticker": "DT",
-   "price": 47.45,
+   "price": 47.64,
    "high52": 65.25,
-   "drawdown": 0.273,
-   "dollar_vol": 401145909,
+   "drawdown": 0.27,
+   "dollar_vol": 400998582,
    "name": "Dynatrace, Inc.",
    "sector": "Technology",
-   "market_cap": 13615499264,
+   "market_cap": 13670018048,
    "dilution": -0.0443,
    "gate_flags": [],
    "gate_pass": true,
@@ -857,13 +810,13 @@
   },
   {
    "ticker": "ONON",
-   "price": 31.79,
+   "price": 31.24,
    "high52": 50.63,
-   "drawdown": 0.372,
-   "dollar_vol": 344388830,
+   "drawdown": 0.383,
+   "dollar_vol": 345052020,
    "name": "On Holding AG",
    "sector": "Consumer Cyclical",
-   "market_cap": 10634540032,
+   "market_cap": 10450550784,
    "dilution": 0.0107,
    "gate_flags": [],
    "gate_pass": true,
@@ -904,13 +857,13 @@
   },
   {
    "ticker": "HUBS",
-   "price": 207.45,
+   "price": 200.07,
    "high52": 405.83,
-   "drawdown": 0.489,
-   "dollar_vol": 334211993,
+   "drawdown": 0.507,
+   "dollar_vol": 333817894,
    "name": "HubSpot, Inc.",
    "sector": "Technology",
-   "market_cap": 10131123200,
+   "market_cap": 9770711040,
    "dilution": -0.0707,
    "gate_flags": [],
    "gate_pass": true,
@@ -951,13 +904,13 @@
   },
   {
    "ticker": "ESTC",
-   "price": 84.28,
+   "price": 83.23,
    "high52": 106.58,
-   "drawdown": 0.209,
-   "dollar_vol": 186221459,
+   "drawdown": 0.219,
+   "dollar_vol": 182293328,
    "name": "Elastic N.V.",
    "sector": "Technology",
-   "market_cap": 8908337152,
+   "market_cap": 8797352960,
    "dilution": 0.017,
    "gate_flags": [],
    "gate_pass": true,
@@ -997,61 +950,14 @@
    ]
   },
   {
-   "ticker": "DUOL",
-   "price": 155.34,
-   "high52": 209.08,
-   "drawdown": 0.257,
-   "dollar_vol": 183372660,
-   "name": "Duolingo, Inc.",
-   "sector": "Technology",
-   "market_cap": 7328670720,
-   "dilution": 0.0103,
-   "gate_flags": [],
-   "gate_pass": true,
-   "growth_basis": "سنوي",
-   "growth_points": 3,
-   "rev_growth_last": 0.3871,
-   "rev_growth_streak": 3,
-   "gross_margin": 0.7286,
-   "q3_score": 1.0,
-   "q3_why": [
-    "نمو +39% بهامش 73% — 3/3 فترة سنوي"
-   ],
-   "net_cash": 1155391000,
-   "fcf_quarter": 75340000,
-   "runway_quarters": 99,
-   "q4_score": 1.0,
-   "q4_why": [
-    "صافي نقد موجب، تدفق حر موجب"
-   ],
-   "fwd_eps": 7.71,
-   "hist_pe_3y": null,
-   "fair_value": null,
-   "gap_pct": null,
-   "auto_score": 2.0,
-   "manual_pending": [
-    "١ المشكلة",
-    "٢ لماذا الآن",
-    "٥ السور"
-   ],
-   "needs_web_check": [
-    "تأخير إيداع",
-    "ضعف رقابي",
-    "استمرارية المنشأة"
-   ],
-   "notes": [
-    "لا مرساة تقييم — EPS آجل سالب أو مضاعف تاريخي غير مستقر"
-   ]
-  },
-  {
    "ticker": "CELH",
-   "price": 30.21,
+   "price": 32.61,
    "high52": 56.69,
-   "drawdown": 0.467,
-   "dollar_vol": 178258829,
+   "drawdown": 0.425,
+   "dollar_vol": 182271457,
    "name": "Celsius Holdings, Inc.",
    "sector": "Consumer Defensive",
-   "market_cap": 7569305600,
+   "market_cap": 8170641408,
    "dilution": -0.0202,
    "gate_flags": [],
    "gate_pass": true,
@@ -1091,34 +997,34 @@
    ]
   },
   {
-   "ticker": "GTLB",
-   "price": 45.57,
-   "high52": 57.97,
-   "drawdown": 0.214,
-   "dollar_vol": 176690158,
-   "name": "GitLab Inc.",
+   "ticker": "DUOL",
+   "price": 158.54,
+   "high52": 209.08,
+   "drawdown": 0.242,
+   "dollar_vol": 181323457,
+   "name": "Duolingo, Inc.",
    "sector": "Technology",
-   "market_cap": 7592645632,
-   "dilution": -0.0061,
+   "market_cap": 7479641088,
+   "dilution": 0.0103,
    "gate_flags": [],
    "gate_pass": true,
    "growth_basis": "سنوي",
    "growth_points": 3,
-   "rev_growth_last": 0.2581,
+   "rev_growth_last": 0.3871,
    "rev_growth_streak": 3,
-   "gross_margin": 0.8406,
+   "gross_margin": 0.7286,
    "q3_score": 1.0,
    "q3_why": [
-    "نمو +26% بهامش 84% — 3/3 فترة سنوي"
+    "نمو +39% بهامش 73% — 3/3 فترة سنوي"
    ],
-   "net_cash": 226304000,
-   "fcf_quarter": -3305000,
-   "runway_quarters": 68.5,
+   "net_cash": 1155391000,
+   "fcf_quarter": 75340000,
+   "runway_quarters": 99,
    "q4_score": 1.0,
    "q4_why": [
-    "صافي نقد موجب، مدرج 69 أرباع"
+    "صافي نقد موجب، تدفق حر موجب"
    ],
-   "fwd_eps": 1.04,
+   "fwd_eps": 7.71,
    "hist_pe_3y": null,
    "fair_value": null,
    "gap_pct": null,
@@ -1139,13 +1045,13 @@
   },
   {
    "ticker": "PINS",
-   "price": 20.32,
+   "price": 21.29,
    "high52": 27.79,
-   "drawdown": 0.269,
-   "dollar_vol": 274844316,
+   "drawdown": 0.234,
+   "dollar_vol": 280521102,
    "name": "Pinterest, Inc.",
    "sector": "Communication Services",
-   "market_cap": 11653679104,
+   "market_cap": 12209982464,
    "dilution": -0.1383,
    "gate_flags": [],
    "gate_pass": true,
@@ -1168,7 +1074,7 @@
    "fwd_eps": 2.27,
    "hist_pe_3y": 24.0,
    "fair_value": 54.32,
-   "gap_pct": 1.673,
+   "gap_pct": 1.551,
    "auto_score": 1.5,
    "manual_pending": [
     "١ المشكلة",
@@ -1181,8 +1087,98 @@
     "استمرارية المنشأة"
    ],
    "notes": [
-    "فجوة +167% مشكوك فيها — تحقق يدوياً"
+    "فجوة +155% مشكوك فيها — تحقق يدوياً"
    ]
+  },
+  {
+   "ticker": "FSLR",
+   "price": 155.66,
+   "high52": 318.25,
+   "drawdown": 0.511,
+   "dollar_vol": 494701215,
+   "name": "First Solar, Inc.",
+   "sector": "Technology",
+   "market_cap": 16730516480,
+   "dilution": 0.0016,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.2409,
+   "rev_growth_streak": 3,
+   "gross_margin": 0.5793,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +24% بهامش 58% — 3/3 فترة سنوي"
+   ],
+   "net_cash": 1251029000,
+   "fcf_quarter": -197760000,
+   "runway_quarters": 8.0,
+   "q4_score": 0.5,
+   "q4_why": [
+    "مدرج 8 أرباع"
+   ],
+   "fwd_eps": 23.13,
+   "hist_pe_3y": 16.7,
+   "fair_value": 385.71,
+   "gap_pct": 1.478,
+   "auto_score": 1.5,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
+  },
+  {
+   "ticker": "EPAM",
+   "price": 163.07,
+   "high52": 221.4,
+   "drawdown": 0.263,
+   "dollar_vol": 159859851,
+   "name": "EPAM Systems, Inc.",
+   "sector": "Technology",
+   "market_cap": 8320375808,
+   "dilution": -0.0625,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.1542,
+   "rev_growth_streak": 1,
+   "gross_margin": 0.3126,
+   "q3_score": 0.5,
+   "q3_why": [
+    "نمو +15% بهامش 31% — دون العتبة الكاملة (سنوي)"
+   ],
+   "net_cash": 818845000,
+   "fcf_quarter": 274158000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 14.32,
+   "hist_pe_3y": 25.6,
+   "fair_value": 367.2,
+   "gap_pct": 1.252,
+   "auto_score": 1.5,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
   }
  ],
  "rejected_by_gate": [
@@ -1229,6 +1225,13 @@
    ]
   },
   {
+   "ticker": "WDC",
+   "name": "Western Digital Corporation",
+   "flags": [
+    "تخفيف ملكية +10.1% سنوياً"
+   ]
+  },
+  {
    "ticker": "BKNG",
    "name": "Booking Holdings Inc. Common St",
    "flags": [
@@ -1236,15 +1239,15 @@
    ]
   },
   {
-   "ticker": "DELL",
-   "name": "Dell Technologies Inc.",
+   "ticker": "WYNN",
+   "name": "Wynn Resorts, Limited",
    "flags": [
     "حقوق مساهمين سالبة"
    ]
   },
   {
-   "ticker": "WYNN",
-   "name": "Wynn Resorts, Limited",
+   "ticker": "DELL",
+   "name": "Dell Technologies Inc.",
    "flags": [
     "حقوق مساهمين سالبة"
    ]
@@ -1264,20 +1267,6 @@
    ]
   },
   {
-   "ticker": "SNOW",
-   "name": "Snowflake Inc.",
-   "flags": [
-    "تخفيف ملكية +3.0% سنوياً"
-   ]
-  },
-  {
-   "ticker": "SNPS",
-   "name": "Synopsys, Inc.",
-   "flags": [
-    "تخفيف ملكية +3.0% سنوياً"
-   ]
-  },
-  {
    "ticker": "NTRA",
    "name": "Natera, Inc.",
    "flags": [
@@ -1285,10 +1274,32 @@
    ]
   },
   {
+   "ticker": "WULF",
+   "name": "TeraWulf Inc.",
+   "flags": [
+    "تخفيف ملكية +19.4% سنوياً"
+   ]
+  },
+  {
+   "ticker": "HUT",
+   "name": "Hut 8 Corp.",
+   "flags": [
+    "تخفيف ملكية +11.2% سنوياً"
+   ]
+  },
+  {
    "ticker": "TWST",
    "name": "Twist Bioscience Corporation",
    "flags": [
     "تخفيف ملكية +10.7% سنوياً"
+   ]
+  },
+  {
+   "ticker": "RBRK",
+   "name": "Rubrik, Inc.",
+   "flags": [
+    "حقوق مساهمين سالبة",
+    "تخفيف ملكية +3.5% سنوياً"
    ]
   },
   {
@@ -1425,10 +1436,10 @@
    ]
   },
   {
-   "ticker": "FIG",
-   "name": "Figma, Inc.",
+   "ticker": "MDLN",
+   "name": "Medline Inc.",
    "flags": [
-    "تخفيف ملكية +4.3% سنوياً"
+    "تخفيف ملكية +8.3% سنوياً"
    ]
   },
   {
@@ -1439,32 +1450,17 @@
    ]
   },
   {
+   "ticker": "FIG",
+   "name": "Figma, Inc.",
+   "flags": [
+    "تخفيف ملكية +4.3% سنوياً"
+   ]
+  },
+  {
    "ticker": "QXO",
    "name": "QXO, Inc.",
    "flags": [
     "تخفيف ملكية +54.1% سنوياً"
-   ]
-  },
-  {
-   "ticker": "W",
-   "name": "Wayfair Inc.",
-   "flags": [
-    "حقوق مساهمين سالبة",
-    "تخفيف ملكية +4.6% سنوياً"
-   ]
-  },
-  {
-   "ticker": "VIAV",
-   "name": "Viavi Solutions Inc.",
-   "flags": [
-    "تخفيف ملكية +6.3% سنوياً"
-   ]
-  },
-  {
-   "ticker": "SEI",
-   "name": "Solaris Energy Infrastructure, ",
-   "flags": [
-    "تخفيف ملكية +30.8% سنوياً"
    ]
   }
  ]
