@@ -14,8 +14,8 @@
   "contract": "650C 02/12/2026",
   "contract_mid": 6.425,
   "status": "open",
-  "last_price": 650.79,
-  "return_pct": 0.11,
+  "last_price": 649.76,
+  "return_pct": -0.05,
   "exit_price": null,
   "exit_utc": null,
   "days": 1
@@ -56,8 +56,8 @@
   "contract": "342.5C 02/12/2026",
   "contract_mid": 4.325,
   "status": "open",
-  "last_price": 344.75,
-  "return_pct": 0.88,
+  "last_price": 345.225,
+  "return_pct": 1.02,
   "exit_price": null,
   "exit_utc": null,
   "days": 1
