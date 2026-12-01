@@ -1,6 +1,36 @@
 [
  {
   "kind": "scan",
+  "mode": "swing",
+  "run_utc": "2026-12-01T20:30:56Z",
+  "finished_utc": "2026-12-01T20:31:22Z",
+  "duration_s": 26,
+  "event": "workflow_dispatch",
+  "tickers": [
+   "SPY",
+   "QQQ",
+   "NVDA",
+   "TSLA",
+   "AAPL",
+   "MSFT",
+   "AMZN",
+   "META",
+   "GOOGL",
+   "AMD",
+   "AVGO",
+   "PLTR",
+   "NFLX",
+   "CRWV"
+  ],
+  "scanned": 14,
+  "errors": 0,
+  "enter": 0,
+  "wait": 0,
+  "alerts": 0,
+  "status": "ok"
+ },
+ {
+  "kind": "scan",
   "mode": "intraday",
   "run_utc": "2026-12-01T19:45:46Z",
   "finished_utc": "2026-12-01T19:46:16Z",
