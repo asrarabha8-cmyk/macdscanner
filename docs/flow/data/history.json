@@ -13,12 +13,12 @@
   "rr": 6.2592,
   "contract": "50C 04/12/2026",
   "contract_mid": 1.7,
-  "status": "open",
-  "last_price": 50.06,
-  "return_pct": 0.0,
-  "exit_price": null,
-  "exit_utc": null,
-  "days": 0
+  "status": "target",
+  "last_price": 51.0,
+  "return_pct": 1.88,
+  "exit_price": 51.0,
+  "exit_utc": "2026-12-02T14:50:00Z",
+  "days": 1
  },
  {
   "id": "NVDA-intraday-2026-12-02T14:45:49Z",
@@ -34,12 +34,12 @@
   "rr": 4.534,
   "contract": "152.5C 02/12/2026",
   "contract_mid": 2.23,
-  "status": "open",
-  "last_price": 152.92,
-  "return_pct": 0.0,
-  "exit_price": null,
-  "exit_utc": null,
-  "days": 0
+  "status": "stop",
+  "last_price": 152.4612,
+  "return_pct": -0.3,
+  "exit_price": 152.4612,
+  "exit_utc": "2026-12-02T14:50:00Z",
+  "days": 1
  },
  {
   "id": "META-intraday-2026-12-01T19:46:02Z",
