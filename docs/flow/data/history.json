@@ -1,5 +1,26 @@
 [
  {
+  "id": "TSLA-intraday-2026-12-03T15:45:58Z",
+  "ticker": "TSLA",
+  "mode": "intraday",
+  "direction": "bull",
+  "source": "scan",
+  "time_utc": "2026-12-03T15:45:58Z",
+  "score": 72,
+  "entry": 425.44,
+  "stop": 422.7231,
+  "target": 430.0,
+  "rr": 1.6784,
+  "contract": "425C 04/12/2026",
+  "contract_mid": 6.575,
+  "status": "open",
+  "last_price": 425.44,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "CRWV-intraday-2026-12-02T20:46:13Z",
   "ticker": "CRWV",
   "mode": "intraday",
