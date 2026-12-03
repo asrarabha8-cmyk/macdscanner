@@ -77,8 +77,8 @@
   "contract": "290C 04/12/2026",
   "contract_mid": 3.425,
   "status": "open",
-  "last_price": 291.125,
-  "return_pct": -0.01,
+  "last_price": 291.18,
+  "return_pct": 0.01,
   "exit_price": null,
   "exit_utc": null,
   "days": 1
