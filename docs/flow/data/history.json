@@ -13,12 +13,12 @@
   "rr": 3.1031,
   "contract": "317.5P 04/12/2026",
   "contract_mid": 1.94,
-  "status": "open",
-  "last_price": 317.96,
-  "return_pct": 0.0,
-  "exit_price": null,
-  "exit_utc": null,
-  "days": 0
+  "status": "stop",
+  "last_price": 318.9139,
+  "return_pct": -0.3,
+  "exit_price": 318.9139,
+  "exit_utc": "2026-12-04T16:55:00Z",
+  "days": 1
  },
  {
   "id": "AMZN-intraday-2026-12-04T16:46:01Z",
@@ -35,11 +35,11 @@
   "contract": "255P 04/12/2026",
   "contract_mid": 1.27,
   "status": "open",
-  "last_price": 254.865,
-  "return_pct": 0.0,
+  "last_price": 253.34,
+  "return_pct": 0.6,
   "exit_price": null,
   "exit_utc": null,
-  "days": 0
+  "days": 1
  },
  {
   "id": "NVDA-intraday-2026-12-04T15:45:55Z",
@@ -55,11 +55,11 @@
   "rr": 1.5948,
   "contract": "138P 07/12/2026",
   "contract_mid": 3.6,
-  "status": "open",
-  "last_price": 138.445,
-  "return_pct": -0.69,
-  "exit_price": null,
-  "exit_utc": null,
+  "status": "stop",
+  "last_price": 139.0595,
+  "return_pct": -1.14,
+  "exit_price": 139.0595,
+  "exit_utc": "2026-12-04T16:45:00Z",
   "days": 1
  },
  {
