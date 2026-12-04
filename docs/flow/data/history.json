@@ -1,5 +1,26 @@
 [
  {
+  "id": "PLTR-intraday-2026-12-04T20:46:06Z",
+  "ticker": "PLTR",
+  "mode": "intraday",
+  "direction": "bear",
+  "source": "scan",
+  "time_utc": "2026-12-04T20:46:06Z",
+  "score": 75,
+  "entry": 177.0004,
+  "stop": 179.4273,
+  "target": 170.0,
+  "rr": 2.8845,
+  "contract": "177.5P 11/12/2026",
+  "contract_mid": 5.575,
+  "status": "open",
+  "last_price": 177.0004,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "AVGO-intraday-2026-12-04T16:46:14Z",
   "ticker": "AVGO",
   "mode": "intraday",
