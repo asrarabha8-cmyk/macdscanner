@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-04",
+ "hi": 736.2,
+ "lo": 733.16,
+ "range_pct": 0.414,
+ "avg_pct": 0.608,
+ "ratio": 0.68,
+ "status": "signal",
+ "cp": "P",
+ "strike": 731,
+ "signal_bar": "2026-12-04 09:45:00-05:00",
+ "entry_bar": "2026-12-04 09:50:00-05:00",
+ "spy_px": 730.75,
+ "est_entry": 0.75,
+ "final": true
+}
