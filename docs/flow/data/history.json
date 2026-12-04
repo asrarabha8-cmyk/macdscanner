@@ -76,11 +76,11 @@
   "rr": 4.03,
   "contract": "290C 04/12/2026",
   "contract_mid": 3.425,
-  "status": "open",
-  "last_price": 291.18,
-  "return_pct": 0.01,
-  "exit_price": null,
-  "exit_utc": null,
+  "status": "expired",
+  "last_price": 291.6178,
+  "return_pct": 0.16,
+  "exit_price": 291.6178,
+  "exit_utc": "2026-12-03T20:55:00Z",
   "days": 1
  },
  {
