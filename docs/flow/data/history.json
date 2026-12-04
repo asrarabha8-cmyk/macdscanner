@@ -1,5 +1,26 @@
 [
  {
+  "id": "NVDA-intraday-2026-12-04T15:45:55Z",
+  "ticker": "NVDA",
+  "mode": "intraday",
+  "direction": "bear",
+  "source": "scan",
+  "time_utc": "2026-12-04T15:45:55Z",
+  "score": 71,
+  "entry": 137.495,
+  "stop": 139.0595,
+  "target": 135.0,
+  "rr": 1.5948,
+  "contract": "138P 07/12/2026",
+  "contract_mid": 3.6,
+  "status": "open",
+  "last_price": 137.495,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "CRWV-intraday-2026-12-03T19:46:16Z",
   "ticker": "CRWV",
   "mode": "intraday",
