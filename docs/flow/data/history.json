@@ -13,12 +13,12 @@
   "rr": 2.8845,
   "contract": "177.5P 11/12/2026",
   "contract_mid": 5.575,
-  "status": "open",
-  "last_price": 177.0004,
-  "return_pct": 0.0,
-  "exit_price": null,
-  "exit_utc": null,
-  "days": 0
+  "status": "expired",
+  "last_price": 177.82,
+  "return_pct": -0.46,
+  "exit_price": 177.82,
+  "exit_utc": "2026-12-04T20:55:00Z",
+  "days": 1
  },
  {
   "id": "AVGO-intraday-2026-12-04T16:46:14Z",
