@@ -14,11 +14,11 @@
   "contract": "352.5C 09/12/2026",
   "contract_mid": 1.97,
   "status": "open",
-  "last_price": 352.37,
-  "return_pct": 0.0,
+  "last_price": 353.02,
+  "return_pct": 0.18,
   "exit_price": null,
   "exit_utc": null,
-  "days": 0
+  "days": 1
  },
  {
   "id": "SPY-intraday-2026-12-08T17:45:45Z",
