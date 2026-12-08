@@ -1,5 +1,33 @@
 [
  {
+  "id": "CRWV-intraday-2026-12-08T17:46:08Z",
+  "ticker": "CRWV",
+  "mode": "intraday",
+  "direction": "bull",
+  "source": "scan",
+  "time_utc": "2026-12-08T17:46:08Z",
+  "score": 83,
+  "entry": 45.25,
+  "stop": 45.1142,
+  "target": 46.0,
+  "rr": 5.5249,
+  "contract": "45.5C 11/12/2026",
+  "contract_mid": 2.28,
+  "status": "open",
+  "last_price": 45.25,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0,
+  "market": {
+   "ticker": "SPY",
+   "last": 721.59,
+   "vwap": 722.0552,
+   "up": false,
+   "bar": "2026-12-08T12:30:00-05:00"
+  }
+ },
+ {
   "id": "NFLX-intraday-2026-12-07T19:53:04Z",
   "ticker": "NFLX",
   "mode": "intraday",

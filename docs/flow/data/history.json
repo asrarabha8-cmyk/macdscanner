@@ -1,5 +1,26 @@
 [
  {
+  "id": "SPY-intraday-2026-12-08T17:45:45Z",
+  "ticker": "SPY",
+  "mode": "intraday",
+  "direction": "bear",
+  "source": "scan",
+  "time_utc": "2026-12-08T17:45:45Z",
+  "score": 74,
+  "entry": 721.59,
+  "stop": 723.7548,
+  "target": 715.0,
+  "rr": 3.0442,
+  "contract": "722P 09/12/2026",
+  "contract_mid": 4.195,
+  "status": "open",
+  "last_price": 721.59,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "TSLA-intraday-2026-12-08T16:45:50Z",
   "ticker": "TSLA",
   "mode": "intraday",
@@ -14,11 +35,11 @@
   "contract": "357.5P 09/12/2026",
   "contract_mid": 5.6,
   "status": "open",
-  "last_price": 356.65,
-  "return_pct": 0.0,
+  "last_price": 355.85,
+  "return_pct": 0.22,
   "exit_price": null,
   "exit_utc": null,
-  "days": 0
+  "days": 1
  },
  {
   "id": "PLTR-intraday-2026-12-04T20:46:06Z",
