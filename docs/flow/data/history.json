@@ -13,12 +13,12 @@
   "rr": 3.0442,
   "contract": "722P 09/12/2026",
   "contract_mid": 4.195,
-  "status": "open",
-  "last_price": 721.59,
-  "return_pct": 0.0,
-  "exit_price": null,
-  "exit_utc": null,
-  "days": 0
+  "status": "stop",
+  "last_price": 723.7548,
+  "return_pct": -0.3,
+  "exit_price": 723.7548,
+  "exit_utc": "2026-12-08T17:55:00Z",
+  "days": 1
  },
  {
   "id": "TSLA-intraday-2026-12-08T16:45:50Z",
@@ -34,11 +34,11 @@
   "rr": 5.7813,
   "contract": "357.5P 09/12/2026",
   "contract_mid": 5.6,
-  "status": "open",
-  "last_price": 355.85,
-  "return_pct": 0.22,
-  "exit_price": null,
-  "exit_utc": null,
+  "status": "stop",
+  "last_price": 357.8003,
+  "return_pct": -0.32,
+  "exit_price": 357.8003,
+  "exit_utc": "2026-12-08T17:45:00Z",
   "days": 1
  },
  {
