@@ -1,5 +1,26 @@
 [
  {
+  "id": "AAPL-intraday-2026-12-09T20:46:04Z",
+  "ticker": "AAPL",
+  "mode": "intraday",
+  "direction": "bear",
+  "source": "scan",
+  "time_utc": "2026-12-09T20:46:04Z",
+  "score": 70,
+  "entry": 349.075,
+  "stop": 351.3412,
+  "target": 345.0,
+  "rr": 1.7982,
+  "contract": "350P 11/12/2026",
+  "contract_mid": 3.675,
+  "status": "open",
+  "last_price": 349.075,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "AAPL-intraday-2026-12-08T19:45:57Z",
   "ticker": "AAPL",
   "mode": "intraday",
