@@ -1,5 +1,26 @@
 [
  {
+  "id": "CRWV-intraday-2026-12-10T14:46:03Z",
+  "ticker": "CRWV",
+  "mode": "intraday",
+  "direction": "bull",
+  "source": "scan",
+  "time_utc": "2026-12-10T14:46:03Z",
+  "score": 70,
+  "entry": 45.96,
+  "stop": 45.8221,
+  "target": 48.0,
+  "rr": 14.7955,
+  "contract": null,
+  "contract_mid": null,
+  "status": "open",
+  "last_price": 45.96,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "AAPL-intraday-2026-12-09T20:46:04Z",
   "ticker": "AAPL",
   "mode": "intraday",
@@ -13,12 +34,12 @@
   "rr": 1.7982,
   "contract": "350P 11/12/2026",
   "contract_mid": 3.675,
-  "status": "open",
-  "last_price": 349.075,
-  "return_pct": 0.0,
-  "exit_price": null,
-  "exit_utc": null,
-  "days": 0
+  "status": "stop",
+  "last_price": 351.3412,
+  "return_pct": -0.65,
+  "exit_price": 351.3412,
+  "exit_utc": "2026-12-09T20:50:00Z",
+  "days": 1
  },
  {
   "id": "AAPL-intraday-2026-12-08T19:45:57Z",

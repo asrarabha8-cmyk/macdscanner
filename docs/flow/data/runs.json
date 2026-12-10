@@ -2,6 +2,36 @@
  {
   "kind": "scan",
   "mode": "intraday",
+  "run_utc": "2026-12-10T14:45:39Z",
+  "finished_utc": "2026-12-10T14:46:05Z",
+  "duration_s": 26,
+  "event": "workflow_dispatch",
+  "tickers": [
+   "SPY",
+   "QQQ",
+   "NVDA",
+   "TSLA",
+   "AAPL",
+   "MSFT",
+   "AMZN",
+   "META",
+   "GOOGL",
+   "AMD",
+   "AVGO",
+   "PLTR",
+   "NFLX",
+   "CRWV"
+  ],
+  "scanned": 14,
+  "errors": 0,
+  "enter": 1,
+  "wait": 2,
+  "alerts": 1,
+  "status": "ok"
+ },
+ {
+  "kind": "scan",
+  "mode": "intraday",
   "run_utc": "2026-12-09T20:45:56Z",
   "finished_utc": "2026-12-09T20:46:21Z",
   "duration_s": 25,
@@ -5891,36 +5921,6 @@
   "enter": 1,
   "wait": 1,
   "alerts": 1,
-  "status": "ok"
- },
- {
-  "kind": "scan",
-  "mode": "intraday",
-  "run_utc": "2026-10-21T16:51:33Z",
-  "finished_utc": "2026-10-21T16:52:00Z",
-  "duration_s": 26,
-  "event": "repository_dispatch",
-  "tickers": [
-   "SPY",
-   "QQQ",
-   "NVDA",
-   "TSLA",
-   "AAPL",
-   "MSFT",
-   "AMZN",
-   "META",
-   "GOOGL",
-   "AMD",
-   "AVGO",
-   "PLTR",
-   "NFLX",
-   "CRWV"
-  ],
-  "scanned": 14,
-  "errors": 0,
-  "enter": 0,
-  "wait": 2,
-  "alerts": 0,
   "status": "ok"
  }
 ]
