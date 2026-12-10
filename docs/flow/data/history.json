@@ -1,5 +1,26 @@
 [
  {
+  "id": "NFLX-intraday-2026-12-10T16:46:15Z",
+  "ticker": "NFLX",
+  "mode": "intraday",
+  "direction": "bear",
+  "source": "scan",
+  "time_utc": "2026-12-10T16:46:15Z",
+  "score": 75,
+  "entry": 59.89,
+  "stop": 60.4531,
+  "target": 59.0,
+  "rr": 1.5806,
+  "contract": "60P 11/12/2026",
+  "contract_mid": 0.66,
+  "status": "open",
+  "last_price": 59.89,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "CRWV-intraday-2026-12-10T14:46:03Z",
   "ticker": "CRWV",
   "mode": "intraday",
