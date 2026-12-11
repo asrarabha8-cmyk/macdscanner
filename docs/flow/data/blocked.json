@@ -1,5 +1,33 @@
 [
  {
+  "id": "PLTR-intraday-2026-12-11T20:46:07Z",
+  "ticker": "PLTR",
+  "mode": "intraday",
+  "direction": "bull",
+  "source": "scan",
+  "time_utc": "2026-12-11T20:46:07Z",
+  "score": 72,
+  "entry": 180.12,
+  "stop": 178.3164,
+  "target": 185.0,
+  "rr": 2.7057,
+  "contract": "180C 18/12/2026",
+  "contract_mid": 5.7,
+  "status": "open",
+  "last_price": 180.12,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0,
+  "market": {
+   "ticker": "SPY",
+   "last": 705.84,
+   "vwap": 707.2542,
+   "up": false,
+   "bar": "2026-12-11T15:30:00-05:00"
+  }
+ },
+ {
   "id": "CRWV-intraday-2026-12-08T17:46:08Z",
   "ticker": "CRWV",
   "mode": "intraday",
