@@ -16,7 +16,7 @@
    "pct": -55.9
   }
  },
- "updated": "2026-12-10T09:56Z",
+ "updated": "2026-12-11T10:36Z",
  "trades": [
   {
    "symbol": "SPY",
@@ -406,7 +406,7 @@
   {
    "symbol": "SPY",
    "entry_date": "2021-07-16",
-   "entry": 402.15,
+   "entry": 402.14,
    "kind": "backfill",
    "status": "closed",
    "exit_date": "2021-07-21",
