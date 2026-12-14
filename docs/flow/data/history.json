@@ -1,5 +1,26 @@
 [
  {
+  "id": "AMZN-intraday-2026-12-14T15:45:56Z",
+  "ticker": "AMZN",
+  "mode": "intraday",
+  "direction": "bull",
+  "source": "scan",
+  "time_utc": "2026-12-14T15:45:56Z",
+  "score": 77,
+  "entry": 255.305,
+  "stop": 254.221,
+  "target": 257.5,
+  "rr": 2.0249,
+  "contract": "255C 14/12/2026",
+  "contract_mid": 1.12,
+  "status": "open",
+  "last_price": 255.305,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "AVGO-intraday-2026-12-10T20:46:08Z",
   "ticker": "AVGO",
   "mode": "intraday",
