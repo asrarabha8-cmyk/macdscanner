@@ -1,5 +1,26 @@
 [
  {
+  "id": "PLTR-swing-2026-12-14T20:31:12Z",
+  "ticker": "PLTR",
+  "mode": "swing",
+  "direction": "bull",
+  "source": "scan",
+  "time_utc": "2026-12-14T20:31:12Z",
+  "score": 81,
+  "entry": 176.805,
+  "stop": 163.7558,
+  "target": 200.0,
+  "rr": 1.7775,
+  "contract": "175C 15/01/2027",
+  "contract_mid": 12.575,
+  "status": "open",
+  "last_price": 176.805,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "MSFT-intraday-2026-12-14T18:45:58Z",
   "ticker": "MSFT",
   "mode": "intraday",
@@ -14,8 +35,8 @@
   "contract": "432.5P 16/12/2026",
   "contract_mid": 6.4,
   "status": "open",
-  "last_price": 431.52,
-  "return_pct": 0.08,
+  "last_price": 428.925,
+  "return_pct": 0.68,
   "exit_price": null,
   "exit_utc": null,
   "days": 1
