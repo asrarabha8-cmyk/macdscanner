@@ -1,5 +1,26 @@
 [
  {
+  "id": "MSFT-intraday-2026-12-14T18:45:58Z",
+  "ticker": "MSFT",
+  "mode": "intraday",
+  "direction": "bear",
+  "source": "scan",
+  "time_utc": "2026-12-14T18:45:58Z",
+  "score": 83,
+  "entry": 431.88,
+  "stop": 437.2211,
+  "target": 425.0,
+  "rr": 1.2881,
+  "contract": "432.5P 16/12/2026",
+  "contract_mid": 6.4,
+  "status": "open",
+  "last_price": 431.88,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "AMZN-intraday-2026-12-14T15:45:56Z",
   "ticker": "AMZN",
   "mode": "intraday",
