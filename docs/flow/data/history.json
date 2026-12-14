@@ -14,11 +14,11 @@
   "contract": "432.5P 16/12/2026",
   "contract_mid": 6.4,
   "status": "open",
-  "last_price": 431.88,
-  "return_pct": 0.0,
+  "last_price": 431.52,
+  "return_pct": 0.08,
   "exit_price": null,
   "exit_utc": null,
-  "days": 0
+  "days": 1
  },
  {
   "id": "AMZN-intraday-2026-12-14T15:45:56Z",
