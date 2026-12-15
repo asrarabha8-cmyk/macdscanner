@@ -14,11 +14,11 @@
   "contract": "175C 15/01/2027",
   "contract_mid": 12.575,
   "status": "open",
-  "last_price": 176.805,
-  "return_pct": 0.0,
+  "last_price": 178.21,
+  "return_pct": 0.79,
   "exit_price": null,
   "exit_utc": null,
-  "days": 0
+  "days": 2
  },
  {
   "id": "MSFT-intraday-2026-12-14T18:45:58Z",
@@ -34,11 +34,11 @@
   "rr": 1.2881,
   "contract": "432.5P 16/12/2026",
   "contract_mid": 6.4,
-  "status": "open",
-  "last_price": 429.255,
-  "return_pct": 0.61,
-  "exit_price": null,
-  "exit_utc": null,
+  "status": "expired",
+  "last_price": 428.1769,
+  "return_pct": 0.86,
+  "exit_price": 428.1769,
+  "exit_utc": "2026-12-14T20:55:00Z",
   "days": 1
  },
  {
