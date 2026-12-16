@@ -1,5 +1,33 @@
 [
  {
+  "id": "TSLA-intraday-2026-12-16T15:45:58Z",
+  "ticker": "TSLA",
+  "mode": "intraday",
+  "direction": "bear",
+  "source": "scan",
+  "time_utc": "2026-12-16T15:45:58Z",
+  "score": 77,
+  "entry": 363.53,
+  "stop": 365.7946,
+  "target": 360.0,
+  "rr": 1.5587,
+  "contract": "365P 18/12/2026",
+  "contract_mid": 7.425,
+  "status": "open",
+  "last_price": 363.53,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0,
+  "market": {
+   "ticker": "SPY",
+   "last": 690.84,
+   "vwap": 690.7825,
+   "up": true,
+   "bar": "2026-12-16T10:30:00-05:00"
+  }
+ },
+ {
   "id": "PLTR-intraday-2026-12-11T20:46:07Z",
   "ticker": "PLTR",
   "mode": "intraday",
