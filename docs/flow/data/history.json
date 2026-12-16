@@ -1,5 +1,26 @@
 [
  {
+  "id": "CRWV-swing-2026-12-16T20:31:24Z",
+  "ticker": "CRWV",
+  "mode": "swing",
+  "direction": "bear",
+  "source": "scan",
+  "time_utc": "2026-12-16T20:31:24Z",
+  "score": 70,
+  "entry": 46.435,
+  "stop": 54.1724,
+  "target": 30.0,
+  "rr": 2.1241,
+  "contract": "50P 15/01/2027",
+  "contract_mid": 7.275,
+  "status": "open",
+  "last_price": 46.435,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "MSFT-intraday-2026-12-16T17:45:59Z",
   "ticker": "MSFT",
   "mode": "intraday",
@@ -14,8 +35,8 @@
   "contract": "422.5C 18/12/2026",
   "contract_mid": 6.675,
   "status": "open",
-  "last_price": 424.615,
-  "return_pct": 0.29,
+  "last_price": 424.82,
+  "return_pct": 0.34,
   "exit_price": null,
   "exit_utc": null,
   "days": 1
@@ -182,8 +203,8 @@
   "contract": "175C 15/01/2027",
   "contract_mid": 12.575,
   "status": "open",
-  "last_price": 182.74,
-  "return_pct": 3.36,
+  "last_price": 183.3007,
+  "return_pct": 3.67,
   "exit_price": null,
   "exit_utc": null,
   "days": 3
