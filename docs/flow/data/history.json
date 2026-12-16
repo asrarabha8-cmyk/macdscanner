@@ -1,5 +1,26 @@
 [
  {
+  "id": "NFLX-intraday-2026-12-16T20:46:02Z",
+  "ticker": "NFLX",
+  "mode": "intraday",
+  "direction": "bull",
+  "source": "scan",
+  "time_utc": "2026-12-16T20:46:02Z",
+  "score": 70,
+  "entry": 59.74,
+  "stop": 59.164,
+  "target": 62.0,
+  "rr": 3.9236,
+  "contract": "60C 18/12/2026",
+  "contract_mid": 0.72,
+  "status": "open",
+  "last_price": 59.74,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "CRWV-swing-2026-12-16T20:31:24Z",
   "ticker": "CRWV",
   "mode": "swing",
@@ -35,8 +56,8 @@
   "contract": "422.5C 18/12/2026",
   "contract_mid": 6.675,
   "status": "open",
-  "last_price": 424.82,
-  "return_pct": 0.34,
+  "last_price": 424.3,
+  "return_pct": 0.22,
   "exit_price": null,
   "exit_utc": null,
   "days": 1
@@ -203,8 +224,8 @@
   "contract": "175C 15/01/2027",
   "contract_mid": 12.575,
   "status": "open",
-  "last_price": 183.3007,
-  "return_pct": 3.67,
+  "last_price": 183.64,
+  "return_pct": 3.87,
   "exit_price": null,
   "exit_utc": null,
   "days": 3
