@@ -1,5 +1,26 @@
 [
  {
+  "id": "MSFT-intraday-2026-12-16T17:45:59Z",
+  "ticker": "MSFT",
+  "mode": "intraday",
+  "direction": "bull",
+  "source": "scan",
+  "time_utc": "2026-12-16T17:45:59Z",
+  "score": 73,
+  "entry": 423.3712,
+  "stop": 421.4944,
+  "target": 430.0,
+  "rr": 3.5319,
+  "contract": "422.5C 18/12/2026",
+  "contract_mid": 6.675,
+  "status": "open",
+  "last_price": 423.3712,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "CRWV-intraday-2026-12-16T15:46:17Z",
   "ticker": "CRWV",
   "mode": "intraday",
@@ -161,8 +182,8 @@
   "contract": "175C 15/01/2027",
   "contract_mid": 12.575,
   "status": "open",
-  "last_price": 179.08,
-  "return_pct": 1.29,
+  "last_price": 179.88,
+  "return_pct": 1.74,
   "exit_price": null,
   "exit_utc": null,
   "days": 3
