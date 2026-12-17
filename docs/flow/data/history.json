@@ -77,8 +77,8 @@
   "contract": "50P 15/01/2027",
   "contract_mid": 7.275,
   "status": "open",
-  "last_price": 51.47,
-  "return_pct": -10.84,
+  "last_price": 51.51,
+  "return_pct": -10.93,
   "exit_price": null,
   "exit_utc": null,
   "days": 2
@@ -266,8 +266,8 @@
   "contract": "175C 15/01/2027",
   "contract_mid": 12.575,
   "status": "open",
-  "last_price": 193.72,
-  "return_pct": 9.57,
+  "last_price": 195.8,
+  "return_pct": 10.74,
   "exit_price": null,
   "exit_utc": null,
   "days": 4
