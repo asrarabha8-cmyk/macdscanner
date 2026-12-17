@@ -34,11 +34,11 @@
   "rr": 1.6177,
   "contract": "257.5C 18/12/2026",
   "contract_mid": 2.81,
-  "status": "open",
-  "last_price": 259.555,
-  "return_pct": 0.54,
-  "exit_price": null,
-  "exit_utc": null,
+  "status": "target",
+  "last_price": 260.0,
+  "return_pct": 0.71,
+  "exit_price": 260.0,
+  "exit_utc": "2026-12-17T17:45:00Z",
   "days": 1
  },
  {
@@ -77,8 +77,8 @@
   "contract": "50P 15/01/2027",
   "contract_mid": 7.275,
   "status": "open",
-  "last_price": 51.315,
-  "return_pct": -10.51,
+  "last_price": 51.245,
+  "return_pct": -10.36,
   "exit_price": null,
   "exit_utc": null,
   "days": 2
@@ -266,8 +266,8 @@
   "contract": "175C 15/01/2027",
   "contract_mid": 12.575,
   "status": "open",
-  "last_price": 192.13,
-  "return_pct": 8.67,
+  "last_price": 193.0,
+  "return_pct": 9.16,
   "exit_price": null,
   "exit_utc": null,
   "days": 4
