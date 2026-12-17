@@ -13,12 +13,12 @@
   "rr": 7.674,
   "contract": "52C 18/12/2026",
   "contract_mid": 1.6,
-  "status": "open",
-  "last_price": 52.025,
-  "return_pct": 0.0,
-  "exit_price": null,
-  "exit_utc": null,
-  "days": 0
+  "status": "stop",
+  "last_price": 51.6373,
+  "return_pct": -0.75,
+  "exit_price": 51.6373,
+  "exit_utc": "2026-12-17T17:00:00Z",
+  "days": 1
  },
  {
   "id": "AMZN-intraday-2026-12-17T16:45:55Z",
@@ -35,11 +35,11 @@
   "contract": "257.5C 18/12/2026",
   "contract_mid": 2.81,
   "status": "open",
-  "last_price": 258.1659,
-  "return_pct": 0.0,
+  "last_price": 259.555,
+  "return_pct": 0.54,
   "exit_price": null,
   "exit_utc": null,
-  "days": 0
+  "days": 1
  },
  {
   "id": "NFLX-intraday-2026-12-16T20:46:02Z",
@@ -77,8 +77,8 @@
   "contract": "50P 15/01/2027",
   "contract_mid": 7.275,
   "status": "open",
-  "last_price": 52.07,
-  "return_pct": -12.14,
+  "last_price": 51.315,
+  "return_pct": -10.51,
   "exit_price": null,
   "exit_utc": null,
   "days": 2
@@ -266,8 +266,8 @@
   "contract": "175C 15/01/2027",
   "contract_mid": 12.575,
   "status": "open",
-  "last_price": 191.1,
-  "return_pct": 8.09,
+  "last_price": 192.13,
+  "return_pct": 8.67,
   "exit_price": null,
   "exit_utc": null,
   "days": 4
