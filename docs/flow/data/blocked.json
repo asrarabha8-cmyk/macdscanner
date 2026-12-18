@@ -1,5 +1,33 @@
 [
  {
+  "id": "CRWV-intraday-2026-12-18T15:46:16Z",
+  "ticker": "CRWV",
+  "mode": "intraday",
+  "direction": "bear",
+  "source": "scan",
+  "time_utc": "2026-12-18T15:46:16Z",
+  "score": 79,
+  "entry": 53.4,
+  "stop": 53.5602,
+  "target": 52.0,
+  "rr": 8.7391,
+  "contract": "54P 24/12/2026",
+  "contract_mid": 2.875,
+  "status": "open",
+  "last_price": 53.4,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0,
+  "market": {
+   "ticker": "SPY",
+   "last": 721.4501,
+   "vwap": 718.0637,
+   "up": true,
+   "bar": "2026-12-18T10:30:00-05:00"
+  }
+ },
+ {
   "id": "MSFT-intraday-2026-12-17T14:46:03Z",
   "ticker": "MSFT",
   "mode": "intraday",
