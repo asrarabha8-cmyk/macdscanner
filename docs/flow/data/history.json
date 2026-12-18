@@ -1,5 +1,26 @@
 [
  {
+  "id": "AMZN-intraday-2026-12-18T20:46:22Z",
+  "ticker": "AMZN",
+  "mode": "intraday",
+  "direction": "bull",
+  "source": "scan",
+  "time_utc": "2026-12-18T20:46:22Z",
+  "score": 73,
+  "entry": 265.155,
+  "stop": 263.6132,
+  "target": 275.0,
+  "rr": 6.3853,
+  "contract": null,
+  "contract_mid": null,
+  "status": "open",
+  "last_price": 265.155,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "NVDA-intraday-2026-12-18T15:45:55Z",
   "ticker": "NVDA",
   "mode": "intraday",
