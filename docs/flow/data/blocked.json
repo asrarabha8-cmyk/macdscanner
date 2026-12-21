@@ -1,5 +1,33 @@
 [
  {
+  "id": "NFLX-intraday-2026-12-21T17:46:20Z",
+  "ticker": "NFLX",
+  "mode": "intraday",
+  "direction": "bull",
+  "source": "scan",
+  "time_utc": "2026-12-21T17:46:20Z",
+  "score": 85,
+  "entry": 63.035,
+  "stop": 62.6022,
+  "target": 65.0,
+  "rr": 4.5402,
+  "contract": "63C 24/12/2026",
+  "contract_mid": 0.84,
+  "status": "open",
+  "last_price": 63.035,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0,
+  "market": {
+   "ticker": "SPY",
+   "last": 729.49,
+   "vwap": 730.6367,
+   "up": false,
+   "bar": "2026-12-21T12:30:00-05:00"
+  }
+ },
+ {
   "id": "CRWV-intraday-2026-12-18T15:46:16Z",
   "ticker": "CRWV",
   "mode": "intraday",

@@ -14,11 +14,11 @@
   "contract": "392.5P 23/12/2026",
   "contract_mid": 5.325,
   "status": "open",
-  "last_price": 392.7925,
-  "return_pct": 0.0,
+  "last_price": 391.76,
+  "return_pct": 0.26,
   "exit_price": null,
   "exit_utc": null,
-  "days": 0
+  "days": 1
  },
  {
   "id": "META-intraday-2026-12-21T15:46:04Z",
