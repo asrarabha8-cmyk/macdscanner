@@ -1,5 +1,26 @@
 [
  {
+  "id": "META-intraday-2026-12-21T15:46:04Z",
+  "ticker": "META",
+  "mode": "intraday",
+  "direction": "bull",
+  "source": "scan",
+  "time_utc": "2026-12-21T15:46:04Z",
+  "score": 78,
+  "entry": 733.575,
+  "stop": 729.2091,
+  "target": 740.0,
+  "rr": 1.4716,
+  "contract": "732.5C 21/12/2026",
+  "contract_mid": 3.4,
+  "status": "open",
+  "last_price": 733.575,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "AMZN-intraday-2026-12-18T20:46:22Z",
   "ticker": "AMZN",
   "mode": "intraday",
