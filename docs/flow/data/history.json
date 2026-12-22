@@ -1,5 +1,26 @@
 [
  {
+  "id": "AVGO-intraday-2026-12-22T20:46:10Z",
+  "ticker": "AVGO",
+  "mode": "intraday",
+  "direction": "bull",
+  "source": "scan",
+  "time_utc": "2026-12-22T20:46:10Z",
+  "score": 78,
+  "entry": 388.585,
+  "stop": 383.8276,
+  "target": 400.0,
+  "rr": 2.3994,
+  "contract": "387.5C 23/12/2026",
+  "contract_mid": 4.375,
+  "status": "open",
+  "last_price": 388.585,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "META-intraday-2026-12-22T19:46:06Z",
   "ticker": "META",
   "mode": "intraday",
@@ -13,11 +34,11 @@
   "rr": 3.2866,
   "contract": "735C 23/12/2026",
   "contract_mid": 4.25,
-  "status": "open",
-  "last_price": 731.01,
-  "return_pct": -0.24,
-  "exit_price": null,
-  "exit_utc": null,
+  "status": "stop",
+  "last_price": 730.5767,
+  "return_pct": -0.3,
+  "exit_price": 730.5767,
+  "exit_utc": "2026-12-22T20:20:00Z",
   "days": 1
  },
  {
