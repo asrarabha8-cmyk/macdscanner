@@ -14,11 +14,11 @@
   "contract": "735C 23/12/2026",
   "contract_mid": 4.25,
   "status": "open",
-  "last_price": 732.775,
-  "return_pct": 0.0,
+  "last_price": 731.01,
+  "return_pct": -0.24,
   "exit_price": null,
   "exit_utc": null,
-  "days": 0
+  "days": 1
  },
  {
   "id": "PLTR-intraday-2026-12-22T15:46:22Z",
