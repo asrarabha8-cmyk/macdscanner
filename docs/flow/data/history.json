@@ -1,5 +1,26 @@
 [
  {
+  "id": "META-intraday-2026-12-22T19:46:06Z",
+  "ticker": "META",
+  "mode": "intraday",
+  "direction": "bull",
+  "source": "scan",
+  "time_utc": "2026-12-22T19:46:06Z",
+  "score": 71,
+  "entry": 732.775,
+  "stop": 730.5767,
+  "target": 740.0,
+  "rr": 3.2866,
+  "contract": "735C 23/12/2026",
+  "contract_mid": 4.25,
+  "status": "open",
+  "last_price": 732.775,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0
+ },
+ {
   "id": "PLTR-intraday-2026-12-22T15:46:22Z",
   "ticker": "PLTR",
   "mode": "intraday",
