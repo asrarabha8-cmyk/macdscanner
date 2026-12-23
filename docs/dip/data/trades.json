@@ -16,7 +16,7 @@
    "pct": -55.9
   }
  },
- "updated": "2026-12-23T00:43Z",
+ "updated": "2026-12-23T01:42Z",
  "trades": [
   {
    "symbol": "SPY",
@@ -989,7 +989,7 @@
   {
    "symbol": "SPY",
    "entry_date": "2024-09-06",
-   "entry": 524.84,
+   "entry": 524.85,
    "kind": "backfill",
    "status": "closed",
    "exit_date": "2024-09-10",
