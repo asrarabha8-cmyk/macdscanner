@@ -35,8 +35,8 @@
   "contract": "207.5C 24/12/2026",
   "contract_mid": 1.68,
   "status": "open",
-  "last_price": 207.73,
-  "return_pct": 0.21,
+  "last_price": 207.33,
+  "return_pct": 0.02,
   "exit_price": null,
   "exit_utc": null,
   "days": 1
