@@ -13,12 +13,12 @@
   "rr": 2.3994,
   "contract": "387.5C 23/12/2026",
   "contract_mid": 4.375,
-  "status": "open",
-  "last_price": 388.585,
-  "return_pct": 0.0,
-  "exit_price": null,
-  "exit_utc": null,
-  "days": 0
+  "status": "expired",
+  "last_price": 388.83,
+  "return_pct": 0.06,
+  "exit_price": 388.83,
+  "exit_utc": "2026-12-22T20:55:00Z",
+  "days": 1
  },
  {
   "id": "META-intraday-2026-12-22T19:46:06Z",
