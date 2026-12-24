@@ -1,5 +1,33 @@
 [
  {
+  "id": "QQQ-intraday-2026-12-24T19:46:03Z",
+  "ticker": "QQQ",
+  "mode": "intraday",
+  "direction": "bear",
+  "source": "scan",
+  "time_utc": "2026-12-24T19:46:03Z",
+  "score": 74,
+  "entry": 679.93,
+  "stop": 682.308,
+  "target": 669.0,
+  "rr": 4.5963,
+  "contract": "680P 28/12/2026",
+  "contract_mid": 2.32,
+  "status": "open",
+  "last_price": 679.93,
+  "return_pct": 0.0,
+  "exit_price": null,
+  "exit_utc": null,
+  "days": 0,
+  "market": {
+   "ticker": "SPY",
+   "last": 740.0719,
+   "vwap": 739.3904,
+   "up": true,
+   "bar": "2026-12-24T14:30:00-05:00"
+  }
+ },
+ {
   "id": "CRWV-intraday-2026-12-23T14:46:23Z",
   "ticker": "CRWV",
   "mode": "intraday",
