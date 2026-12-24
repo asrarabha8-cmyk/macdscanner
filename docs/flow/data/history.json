@@ -14,11 +14,11 @@
   "contract": "65C 24/12/2026",
   "contract_mid": 0.33,
   "status": "open",
-  "last_price": 65.305,
-  "return_pct": 0.0,
+  "last_price": 65.5708,
+  "return_pct": 0.41,
   "exit_price": null,
   "exit_utc": null,
-  "days": 0
+  "days": 1
  },
  {
   "id": "CRWV-intraday-2026-12-24T14:46:39Z",
