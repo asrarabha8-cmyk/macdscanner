@@ -14,8 +14,8 @@
   "contract": "65C 24/12/2026",
   "contract_mid": 0.33,
   "status": "open",
-  "last_price": 65.55,
-  "return_pct": 0.38,
+  "last_price": 65.575,
+  "return_pct": 0.41,
   "exit_price": null,
   "exit_utc": null,
   "days": 1
