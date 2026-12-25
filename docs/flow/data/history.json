@@ -13,11 +13,11 @@
   "rr": 23.9645,
   "contract": "65C 24/12/2026",
   "contract_mid": 0.33,
-  "status": "open",
-  "last_price": 65.575,
-  "return_pct": 0.41,
-  "exit_price": null,
-  "exit_utc": null,
+  "status": "expired",
+  "last_price": 65.58,
+  "return_pct": 0.42,
+  "exit_price": 65.58,
+  "exit_utc": "2026-12-24T20:55:00Z",
   "days": 1
  },
  {
