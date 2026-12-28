@@ -13,11 +13,11 @@
   "rr": 1.4346,
   "contract": "140C 28/12/2026",
   "contract_mid": 0.455,
-  "status": "open",
-  "last_price": 140.455,
-  "return_pct": 0.25,
-  "exit_price": null,
-  "exit_utc": null,
+  "status": "target",
+  "last_price": 141.0,
+  "return_pct": 0.64,
+  "exit_price": 141.0,
+  "exit_utc": "2026-12-28T19:15:00Z",
   "days": 1
  },
  {
