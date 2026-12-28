@@ -14,11 +14,11 @@
   "contract": "140C 28/12/2026",
   "contract_mid": 0.455,
   "status": "open",
-  "last_price": 140.105,
-  "return_pct": 0.0,
+  "last_price": 140.455,
+  "return_pct": 0.25,
   "exit_price": null,
   "exit_utc": null,
-  "days": 0
+  "days": 1
  },
  {
   "id": "NFLX-intraday-2026-12-24T15:46:16Z",
