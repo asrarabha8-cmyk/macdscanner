@@ -188,6 +188,35 @@ def score(trade):
     return added
 
 
+def score_rule(trade):
+    """Side by side (added 2026-12-30 at the owner's request): the same contract sold at the first 5-minute close at +100% or -50% after costs, else at
+    expiry, whatever the index does. Highest and lowest value and their times are kept until expiry."""
+    if trade.get("void") or trade.get("path_done"):
+        return
+    start, last = pd.Timestamp(trade["start"]), pd.Timestamp(f"{trade['expiry']} 15:50", tz=NY)
+    if base.now() < start:
+        return
+    bars = base.polygon(ticker(trade), start.date(), min(base.now().date(), last.date()))
+    if trade["buy"] is None:
+        buy = price_at(bars, start, 30)
+        if buy is None:
+            return
+        trade["buy"] = round(buy + SLIP, 2)
+    held = bars[(bars.index > start) & (bars.index < last)].between_time("09:30", "15:55")
+    if held.empty:
+        return
+    gain = ((held.c - SLIP).clip(lower=0) - trade["buy"] - FEE / 100) / trade["buy"] * 100
+    stamp = lambda moment: pd.Timestamp(moment).isoformat()
+    trade.update(top=round(float(gain.max()), 1), top_at=stamp(gain.idxmax()), low=round(float(gain.min()), 1), low_at=stamp(gain.idxmin()), now=round(float(gain.iloc[-1]), 1))
+    over = base.now() >= last + pd.Timedelta(minutes=30)
+    if trade.get("rule") is None:
+        hit = gain[(gain >= 100) | (gain <= -50)]
+        if len(hit) or over:
+            value, moment = (hit.iloc[0], hit.index[0]) if len(hit) else (gain.iloc[-1], gain.index[-1])
+            trade["rule"] = {"pct": round(float(value), 1), "pnl": round(float(value) * trade["buy"], 2), "at": stamp(moment), "why": "target" if value >= 100 else "stop" if value <= -50 else "time"}
+    trade["path_done"] = bool(over)
+
+
 def clock(stamp):
     local = pd.Timestamp(stamp).tz_convert(base.RIYADH)
     return f"{local.hour % 12 or 12}:{local:%M} {'مساءً' if local.hour >= 12 else 'صباحًا'}"
@@ -220,6 +249,8 @@ def score_text(trade, store):
     lines = ["📊 نتيجة كاردويل XSP (ورقي)", "", f"{label(trade)}: {why}", f"{trade['buy'] * 100:.0f}$ ← {trade['sell3'] * 100:.0f}$ | {trade['pnl3']:+.0f}$"]
     if trade.get("pnl2") is not None:
         lines.append(f"لو خرجت عند TP2: {trade['pnl2']:+.0f}$")
+    if trade.get("rule"):
+        lines.append(f"قاعدة +100% / -50%: {trade['rule']['pct']:+.0f}% ({trade['rule']['pnl']:+.0f}$)")
     done = results(store)
     if done:
         lines += ["", f"المجموع: {len(done)} من {TARGET} | ربح {sum(x > 0 for x in done)} | المتوسط {sum(done) / len(done):+.0f}$"]
@@ -248,7 +279,8 @@ def replay():
         score(trade)
         trade["cheap"] = {"strike": round(float(spy.asof(signal["bar"])) * (1 + 0.014 * trade["side"])), "expiry": str(base.next_session(pd.Timestamp(trade["start"]).date())), "quote": 0.3, "pnl": None}
         score_cheap(trade)
-        print("cheap", trade["cheap"])
+        score_rule(trade)
+        print("rule", trade.get("rule"), trade.get("top"), trade.get("top_at"), trade.get("low"), trade.get("low_at"))
         print({key: trade.get(key) for key in ("id", "side", "index", "stop", "t2", "t3", "h4", "strike", "expiry", "tp2", "tp3", "buy", "pnl2", "pnl3")}, flush=True)
     done = [trade for trade in store["trades"] if trade.get("pnl3") is not None]
     print("replayed", len(store["trades"]), "priced", len(done))
@@ -305,6 +337,7 @@ def main():
                 base.telegram(f"🎯 كاردويل XSP (ورقي): وصل TP2\n\n{label(trade)}\nنكمل على الورق إلى {trade['t3']:.2f}.")
     if now.time() >= dt.time(16, 20):
         for trade in store["trades"]:
+            score_rule(trade)
             if score(trade):
                 base.telegram(score_text(trade, store))
             if score_cheap(trade):

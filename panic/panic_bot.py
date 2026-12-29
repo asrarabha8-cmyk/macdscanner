@@ -59,8 +59,8 @@ def weekly_rsi(day):
     return values
 
 
-def pick(symbol, day):
-    """At-the-money call about a year out that traded in the last days."""
+def pick(symbol, day, days=365, low=300, high=450, step=20):
+    """At-the-money call about `days` out that traded in the last days."""
     price = closes(symbol, day - dt.timedelta(days=6), day)
     if not price:
         return None
@@ -68,10 +68,10 @@ def pick(symbol, day):
     query = dict(underlying_ticker=symbol, contract_type="call", limit=1000)
     if REPLAY:
         query["as_of"] = str(day)
-    rows = api("/v3/reference/options/contracts", **query, **{"expiration_date.gte": str(day + dt.timedelta(days=300)),
-               "expiration_date.lte": str(day + dt.timedelta(days=450)), "strike_price.gte": price * 0.93, "strike_price.lte": price * 1.07})
+    rows = api("/v3/reference/options/contracts", **query, **{"expiration_date.gte": str(day + dt.timedelta(days=low)),
+               "expiration_date.lte": str(day + dt.timedelta(days=high)), "strike_price.gte": price * 0.93, "strike_price.lte": price * 1.07})
     rows = [row for row in rows if row.get("shares_per_contract", 100) == 100]
-    rows.sort(key=lambda row: (abs((day_of(row["expiration_date"]) - day).days - 365) // 20, abs(row["strike_price"] - price)))
+    rows.sort(key=lambda row: (abs((day_of(row["expiration_date"]) - day).days - days) // step, abs(row["strike_price"] - price)))
     for row in rows[:12]:
         paid = closes(row["ticker"], day - dt.timedelta(days=6), day)
         if paid:
@@ -127,12 +127,12 @@ def signal(store, day, values):
     store["trades"] += found
 
 
-def follow(trade, day):
+def follow(trade, day, before=30, halves=True):
     """Update one trade from daily closes. Returns 'double', 'done' or None."""
     expiry, start = day_of(trade["expiry"]), day_of(trade["buy_day"])
     if day < start:
         return None
-    stop = expiry - dt.timedelta(days=30)
+    stop = expiry - dt.timedelta(days=before)
     paid = closes(trade["ticker"], start, min(day, stop))
     if trade["entry"] is None:
         early = [d for d in sorted(paid) if (d - start).days <= 7]
@@ -155,7 +155,7 @@ def follow(trade, day):
             if goal == 100:
                 trade["half"], event = percent(reached.iloc[0]), "double"
     if day >= stop:
-        trade["pct"] = round((trade["half"] + trade["now"]) / 2, 1) if "half" in trade else trade["now"]
+        trade["pct"] = round((trade["half"] + trade["now"]) / 2, 1) if halves and "half" in trade else trade["now"]
         trade["end"], event = trade["now"], "done"
     return event
 

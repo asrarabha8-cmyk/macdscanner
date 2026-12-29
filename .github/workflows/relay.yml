@@ -41,6 +41,8 @@ jobs:
           if win 1700 1715 || win 1815 1830; then start condor.yml -f 'inputs[mode]=score'; fi
           # Panic Calls (paper): every evening it follows open trades; after the last session of the week it counts oversold companies.
           if win 1715 1730 || win 1830 1845; then start panic.yml; fi
+          # EMA 8/48 weekly cross (paper contracts): every evening it follows open trades; new ones after the last session of the week.
+          if win 1730 1745 || win 1845 1900; then start cross.yml; fi
           # Gap Fade Watch: after the daily data is published.
           if win 1745 1800; then start gap_fade.yml; fi
           exit 0
