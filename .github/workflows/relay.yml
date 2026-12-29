@@ -29,20 +29,11 @@ jobs:
           start() { wf=$1; shift; echo "start $wf $*"; gh api -X POST "repos/$REPO/actions/workflows/$wf/dispatches" -f ref=main "$@" || echo "failed: $wf"; }
           win() { [ "$hm" -ge "$1" ] && [ "$hm" -lt "$2" ]; }
           [ "$dow" -le 5 ] || { echo "weekend"; exit 0; }
-          # SPY 0DTE: two tries before the open; the script waits until 9:45 and skips a handled day.
-          if win 900 915 || win 915 930; then start spy_orb_0dte.yml; fi
-          # Flow Scan intraday: once an hour, 9:45-15:45.
-          for h in 945 1045 1145 1245 1345 1445 1545; do
-            if win $h $((h + 15)); then start flow_scan.yml -f 'inputs[mode]=intraday'; fi
-          done
-          # Flow Scan swing: near the close.
-          if win 1530 1545; then start flow_scan.yml -f 'inputs[mode]=swing'; fi
+          # Stopped 2026-12-29 at the owner's request (no proven result): SPY 0DTE ORB, Flow Scan, SMC Breakout.
           # Night Dip (paper): sale reminder after the open, alert before the close (two tries), score after the close.
           if win 930 945; then start night_dip.yml -f 'inputs[mode]=sell'; fi
           if win 1530 1545 || win 1545 1558; then start night_dip.yml -f 'inputs[mode]=alert'; fi
           if win 1645 1700 || win 1800 1815; then start night_dip.yml -f 'inputs[mode]=score'; fi
-          # SMC Breakout: 4-hour candle close and after the daily close.
-          if win 1230 1245 || win 1620 1635; then start smc-scanner.yml; fi
           # Gap Fade Watch: after the daily data is published.
           if win 1745 1800; then start gap_fade.yml; fi
           exit 0

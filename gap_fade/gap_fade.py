@@ -63,7 +63,7 @@ def find_events(df):
     df["av50p"] = g["v"].transform(lambda x: x.shift(1).rolling(50).mean())
     df["av30"] = g["v"].transform(lambda x: x.rolling(30).mean())
     last = df["date"].max()
-    recent = sorted(df["date"].unique())[-3:]  # آخر 3 أيام حتى لا يضيع يوم تأخرت بياناته
+    recent = sorted(df["date"].unique())[-25:]  # آخر 25 يوم حتى لا تضيع أيام تعطل فيها البوت أو تأخرت بياناته
     t = df[df["date"].isin(recent)].copy()
     t["gap"] = t["o"] / t["pc"] - 1
     t["dv"] = t["av30"] * t["c"]
@@ -72,6 +72,8 @@ def find_events(df):
 
 
 def update_outcomes(log, df):
+    log["race"] = log["race"].astype(object)      # an empty column loads as numbers and rejects text
+    log["done"] = log["done"].astype(object)
     by_sym = {s: g.reset_index(drop=True) for s, g in df.groupby("sym", sort=False)}
     for i, r in log.iterrows():
         if r.get("done") in (True, "True"):
