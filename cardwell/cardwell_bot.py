@@ -111,6 +111,45 @@ def new_trade(signal, spot, expiries):
             "t1": level(1), "t2": level(2), "t3": level(3), "strike": round(spot), "expiry": str(day), "tp2": None, "tp3": None, "buy": None}
 
 
+def cheap_contract(trade, spot):
+    """Side by side (added 2026-12-29 at the owner's request): the dearest out-of-the-money contract at $0.30 or less, next session's expiry."""
+    day = str(base.next_session(pd.Timestamp(trade["start"]).date()))
+    chain = yf.Ticker("SPY").option_chain(day)
+    table = chain.calls if trade["side"] > 0 else chain.puts
+    price = table.ask.where(table.ask > 0, table.lastPrice)
+    table = table.assign(price=price)[((table.strike - spot) * trade["side"] >= 0) & price.between(0.05, 0.30) & (table.strike % 1 == 0)]
+    if table.empty:
+        return None
+    row = table.loc[((table.strike - spot).abs()).idxmin()]
+    return {"strike": int(row.strike), "expiry": day, "quote": round(float(row.price), 2), "buy": None, "sell": None, "pnl": None, "peak": None}
+
+
+def score_cheap(trade):
+    cheap = trade.get("cheap")
+    if not cheap or cheap["pnl"] is not None or cheap.get("void"):
+        return False
+    last = pd.Timestamp(f"{cheap['expiry']} 15:50", tz=NY)
+    out = min(pd.Timestamp(trade["tp3"]["at"]), last) if trade["tp3"] else last
+    if out > base.now():
+        return False
+    start = pd.Timestamp(trade["start"])
+    bars = base.polygon(ticker({**trade, **cheap}), start.date(), dt.date.fromisoformat(cheap["expiry"]))
+    buy = price_at(bars, start, 30)
+    if buy is None:
+        cheap["void"] = base.now() - start > pd.Timedelta(days=5)
+        return False
+    held = bars[(bars.index > start) & (bars.index < out)]
+    sale = price_at(bars, out, 30)
+    if sale is None:
+        sale = 0.0 if base.now().date() > last.date() and held.empty else (float(held.c.iloc[-1]) if len(held) else None)
+    if sale is None:
+        return False
+    cheap["buy"], cheap["sell"] = round(buy + 0.01, 2), round(max(sale - (0.01 if sale < 1 else SLIP), 0), 2)
+    cheap["pnl"] = round((cheap["sell"] - cheap["buy"]) * 100 - FEE, 2)
+    cheap["peak"] = round(float(held.c.max()), 2) if len(held) else cheap["buy"]
+    return True
+
+
 def ticker(trade):
     return f"O:SPY{dt.date.fromisoformat(trade['expiry']):%y%m%d}{'C' if trade['side'] > 0 else 'P'}{int(trade['strike']) * 1000:08d}"
 
@@ -162,6 +201,9 @@ def entry_text(trade, others, count, ask=0):
     start = pd.Timestamp(trade["start"])
     lines = [f"{'🟢 شراء' if trade['side'] > 0 else '🔴 بيع'} | كاردويل XSP ساعة (ورقي)", "", f"XSP عند {trade['index']:.2f}", f"🎯 الهدف {trade['t3']:.2f} (TP2 عند {trade['t2']:.2f})", f"🛑 الوقف {trade['stop']:.2f}", "",
              f"العقد: {label(trade)}" + (f"، تقريبًا {ask * 100:.0f}$" if ask else ""), "الدخول: " + ("الحين" if start.time() != dt.time(9, 30) else f"افتتاح الجلسة القادمة {start.date()} {clock(start)}")]
+    if trade.get("cheap"):
+        cheap = trade["cheap"]
+        lines.append(f"💵 الرخيص للمقارنة: {'كول' if trade['side'] > 0 else 'بوت'} {cheap['strike']} ينتهي {cheap['expiry']}، تقريبًا {cheap['quote'] * 100:.0f}$")
     if trade["h4"]:
         lines.append("فريم 4 ساعات موافق ✅")
     if others:
@@ -204,6 +246,9 @@ def replay():
         list(follow(trade, minutes))
         store["trades"].append(trade)
         score(trade)
+        trade["cheap"] = {"strike": round(float(spy.asof(signal["bar"])) * (1 + 0.014 * trade["side"])), "expiry": str(base.next_session(pd.Timestamp(trade["start"]).date())), "quote": 0.3, "pnl": None}
+        score_cheap(trade)
+        print("cheap", trade["cheap"])
         print({key: trade.get(key) for key in ("id", "side", "index", "stop", "t2", "t3", "h4", "strike", "expiry", "tp2", "tp3", "buy", "pnl2", "pnl3")}, flush=True)
     done = [trade for trade in store["trades"] if trade.get("pnl3") is not None]
     print("replayed", len(store["trades"]), "priced", len(done))
@@ -244,6 +289,10 @@ def main():
             ask = float(table[table.strike == float(trade["strike"])].iloc[0].ask or 0)
         except Exception as error:
             print("no quote:", type(error).__name__)
+        try:
+            trade["cheap"] = cheap_contract(trade, spot)
+        except Exception as error:
+            print("no cheap contract:", type(error).__name__)
         base.telegram(entry_text(trade, others, len(store["trades"]) + 1, ask) + ("" if now - end < pd.Timedelta(minutes=20) else f"\n⚠️ تأخر التنبيه، الإشارة كانت {clock(end)}."))
         store["trades"].append(trade)
     for trade in store["trades"]:
@@ -258,6 +307,9 @@ def main():
         for trade in store["trades"]:
             if score(trade):
                 base.telegram(score_text(trade, store))
+            if score_cheap(trade):
+                cheap, done = trade["cheap"], [t["cheap"]["pnl"] for t in store["trades"] if t.get("cheap") and t["cheap"]["pnl"] is not None]
+                base.telegram(f"💵 العقد الرخيص، كاردويل XSP (ورقي)\n\nSPY {'كول' if trade['side'] > 0 else 'بوت'} {cheap['strike']}: {cheap['buy'] * 100:.0f}$ ← {cheap['sell'] * 100:.0f}$ | {cheap['pnl']:+.0f}$\nأعلى قيمة وصلها {cheap['peak'] * 100:.0f}$\n\nالمجموع: {len(done)} صفقة | المتوسط {sum(done) / len(done):+.0f}$")
     store["last"] = {"bar": hourly.index[-1].isoformat(), "state": state, "rsi": round(rsi, 1), "price": round(float(hourly.close.iloc[-1]), 2)}
     if json.dumps(store, sort_keys=True) != before:
         DATA.parent.mkdir(parents=True, exist_ok=True)

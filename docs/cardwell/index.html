@@ -16,9 +16,9 @@ main{max-width:720px;margin:auto;padding:24px 16px 48px}h1{font-size:26px;line-h
 <div class="now"><div class="big" id="avg">…</div><p id="sum" class="dim"></p><div class="bar"><i id="fill" style="width:0"></i></div></div>
 <h2>آخر قراءة</h2><p id="last" class="dim">أول قراءة مع افتتاح السوق القادم.</p>
 <h2>الصفقات</h2><div class="scroll" id="list"></div>
-<h2>القاعدة</h2><ol><li>إشارة المؤشر بإعداداته الأساسية عند إغلاق شمعة الساعة، وقت السوق الرسمي.</li><li>شراء: كول. بيع: بوت. السترايك القريب، وينتهي بعد أسبوع على الأقل.</li><li>الخروج عند <bdi>TP3</bdi> أو الوقف، أو بعد 35 ساعة تداول.</li><li>نتيجة <bdi>TP2</bdi> نسجلها للمقارنة فقط.</li></ol>
+<h2>القاعدة</h2><ol><li>إشارة المؤشر بإعداداته الأساسية عند إغلاق شمعة الساعة، وقت السوق الرسمي.</li><li>شراء: كول. بيع: بوت. السترايك القريب، وينتهي بعد أسبوع على الأقل.</li><li>الخروج عند <bdi>TP3</bdi> أو الوقف، أو بعد 35 ساعة تداول.</li><li>نتيجة <bdi>TP2</bdi> نسجلها للمقارنة فقط.</li><li>الرخيص: عقد بـ 30$ أو أقل ينتهي الجلسة القادمة، للمقارنة فقط.</li></ol>
 <h2>الحكم بعد 30 صفقة</h2><p>إذا كان متوسط الصفقة سالب، نوقف الطريقة. إذا كان موجب، القرار لصاحبه.</p>
-<h2>اختبار آخر سنتين (عقود SPY)</h2><div class="scroll"><table><tr><th></th><th>الصفقات</th><th>الربح</th><th>المتوسط</th><th>أكبر نزول</th></tr><tr><td><bdi>TP3</bdi></td><td>183</td><td>43%</td><td><bdi>+38$</bdi></td><td>5,050$</td></tr><tr><td><bdi>TP2</bdi></td><td>183</td><td>53%</td><td><bdi>+35$</bdi></td><td>5,220$</td></tr></table></div>
+<h2>اختبار آخر سنتين (عقود SPY)</h2><div class="scroll"><table><tr><th></th><th>الصفقات</th><th>الربح</th><th>المتوسط</th><th>أكبر نزول</th></tr><tr><td><bdi>TP3</bdi></td><td>183</td><td>43%</td><td><bdi>+38$</bdi></td><td>5,050$</td></tr><tr><td><bdi>TP2</bdi></td><td>183</td><td>53%</td><td><bdi>+35$</bdi></td><td>5,220$</td></tr><tr><td>الرخيص</td><td>166</td><td>27%</td><td><bdi>+3$</bdi></td><td>447$</td></tr></table></div>
 <p class="dim">بعد الرسوم. النتيجة ما ثبتت إحصائيًا، وعقود الكول خسرت بالمتوسط وعقود البوت كسبت. ليست توصية.</p>
 </main><script>
 const $=i=>document.getElementById(i),m=v=>`<bdi class="${v>0?'up':'down'}">${v>0?'+':''}${Math.round(v)}$</bdi>`,w={target:'الهدف',stop:'الوقف',time:'الوقت'};
@@ -27,6 +27,6 @@ fetch('data/trades.json?'+Date.now()).then(r=>r.json()).then(d=>{
  $('avg').innerHTML=v.length?`متوسط الصفقة ${m(s/v.length)}`:'ننتظر أول نتيجة';
  $('sum').innerHTML=`${v.length} من 30 صفقة`+(v.length?`، ربح ${v.filter(x=>x>0).length}، والمجموع ${m(s)}`:'');$('fill').style.width=Math.min(100,v.length/30*100)+'%';
  if(d.last)$('last').innerHTML=`XSP <bdi>${d.last.price}</bdi>، <bdi>RSI ${d.last.rsi}</bdi>، الحالة: ${d.last.state>0?'صاعد':d.last.state<0?'هابط':'محايد'}`;
- $('list').innerHTML=d.trades.length?'<table><tr><th>التاريخ</th><th>العقد</th><th>الدخول</th><th>الخروج</th><th>TP3</th><th>TP2</th></tr>'+d.trades.slice().reverse().map(t=>`<tr><td>${t.start.slice(0,10)}</td><td><bdi>SPY ${t.strike}${t.side>0?'C':'P'}</bdi></td><td>${t.buy?Math.round(t.buy*100)+'$':'-'}</td><td>${t.tp3?w[t.tp3.why]:t.void?'بدون سعر':'مفتوحة'}</td><td>${t.pnl3!=null?m(t.pnl3):'-'}</td><td>${t.pnl2!=null?m(t.pnl2):'-'}</td></tr>`).join('')+'</table>':'<p class="dim">ما فيه صفقات للحين.</p>';
+ $('list').innerHTML=d.trades.length?'<table><tr><th>التاريخ</th><th>العقد</th><th>الدخول</th><th>الخروج</th><th>TP3</th><th>TP2</th><th>الرخيص</th></tr>'+d.trades.slice().reverse().map(t=>`<tr><td>${t.start.slice(0,10)}</td><td><bdi>SPY ${t.strike}${t.side>0?'C':'P'}</bdi></td><td>${t.buy?Math.round(t.buy*100)+'$':'-'}</td><td>${t.tp3?w[t.tp3.why]:t.void?'بدون سعر':'مفتوحة'}</td><td>${t.pnl3!=null?m(t.pnl3):'-'}</td><td>${t.pnl2!=null?m(t.pnl2):'-'}</td><td>${t.cheap&&t.cheap.pnl!=null?m(t.cheap.pnl):'-'}</td></tr>`).join('')+'</table>':'<p class="dim">ما فيه صفقات للحين.</p>';
 }).catch(()=>{$('avg').textContent='تعذر تحميل البيانات. حدّث الصفحة.'});
 </script></body></html>
