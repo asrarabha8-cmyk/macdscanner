@@ -95,7 +95,11 @@ def signal(store, day, values):
         text = f"😌 مقياس الذعر: {len(counts[30])} من {len(values)} شركة تحت 30، و{len(counts[33])} تحت 33. "
         return telegram(text + ("ما فيه إشارة." if not counts[30] else "ما وصلنا إشارة جديدة."))
     name, level = fired[-1]
-    lines = [TITLES[name], "", f"{len(counts[level])} من {len(values)} شركة كبيرة تحت RSI {level} الأسبوعي."]
+    parts = [n for n, _ in fired if n.startswith("red")]
+    title = TITLES[name]
+    if len(parts) > 1:                            # the count jumped over a step: these parts are due together
+        title = title.split(":")[0] + ": الدفعات " + " و".join({"red": "الأولى", "red2": "الثانية", "red3": "الثالثة"}[n] for n in parts) + " مع بعض"
+    lines = [title, "", f"{len(counts[level])} من {len(values)} شركة كبيرة تحت RSI {level} الأسبوعي."]
     if name == "white":
         telegram("\n".join(lines + ["لا تشتري الحين. جهّز الكاش وانتظر 8 شركات.", "", PAGE]))
         return None
@@ -117,7 +121,7 @@ def signal(store, day, values):
     lines += ["", "الصناديق:"] + [row(t) for t in funds]
     if others:
         lines += ["", "شركات نازلة (الأرخص عقدًا):"] + [row(t) for t in others[:6]] + ([f"و{len(others) - 6} غيرها في الصفحة."] if len(others) > 6 else [])
-    lines += ["", f"الشراء على الورق: آخر جلسة {session}.", "بيع النص عند +100%، والباقي قبل النهاية بشهر.",
+    lines += ["", f"الشراء على الورق: بسعر إغلاق يوم {session}.", "بيع النص عند +100%، والباقي قبل النهاية بشهر.",
               "ممكن العقد ينزل للنص قبل ما يرتفع، وممكن يروح كله." + (" هذي إشارة أضعف: مبلغ صغير بس." if name == "yellow" else ""), "", PAGE]
     telegram("\n".join(lines))
     store["trades"] += found
