@@ -18,7 +18,7 @@ main{max-width:720px;margin:auto;padding:24px 16px 48px}h1{font-size:26px;line-h
 <h2>القاعدة</h2><ol><li>السعر قبل الإغلاق فوق متوسط 200 يوم.</li><li>مؤشر RSI بإعداد 2 تحت 10.</li><li>شراء كول على السعر الحالي، ينتهي الجلسة القادمة، الساعة <bdi>15:55</bdi> بتوقيت نيويورك.</li><li>البيع الساعة <bdi>9:35</bdi> الجلسة القادمة. ما فيه وقف.</li></ol>
 <h2>الحكم بعد 30 ليلة</h2><p>إذا كان متوسط الليلة سالب، نوقف الطريقة. إذا كان موجب، القرار لصاحبه. نحسب SPY، وإذا ما كانت عليه إشارة نحسب QQQ.</p>
 <h2>اختبار آخر سنتين</h2><div class="scroll"><table><tr><th></th><th>الصفقات</th><th>الربح</th><th>المتوسط</th><th>أكبر نزول</th></tr><tr><td>SPY</td><td>35</td><td>60%</td><td><bdi>+37$</bdi></td><td>378$</td></tr><tr><td>QQQ</td><td>41</td><td>51%</td><td><bdi>+77$</bdi></td><td>611$</td></tr></table></div>
-<p class="dim">بعد الرسوم. الشراء في أيام عادية كسب 24 إلى 27$ لأن السوق كان صاعد، والعينة صغيرة. ليست توصية.</p>
+<p class="dim">بعد الرسوم. نفس الشراء كل يوم بدون إشارة كسب 2 إلى 10$ بالمتوسط. العينة صغيرة. ليست توصية.</p>
 </main><script>
 const $=i=>document.getElementById(i),m=v=>`<bdi class="${v>0?'up':'down'}">${v>0?'+':''}${Math.round(v)}$</bdi>`;
 fetch('data/trades.json?'+Date.now()).then(r=>r.json()).then(d=>{
