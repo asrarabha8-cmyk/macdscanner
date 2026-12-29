@@ -34,6 +34,8 @@ jobs:
           if win 930 945; then start night_dip.yml -f 'inputs[mode]=sell'; fi
           if win 1530 1545 || win 1545 1558; then start night_dip.yml -f 'inputs[mode]=alert'; fi
           if win 1645 1700 || win 1800 1815; then start night_dip.yml -f 'inputs[mode]=score'; fi
+          # Cardwell XSP (paper): every 15 minutes in the session, then twice after the close for the real prices.
+          if win 945 1615 || win 1645 1700 || win 1800 1815; then start cardwell.yml; fi
           # Gap Fade Watch: after the daily data is published.
           if win 1745 1800; then start gap_fade.yml; fi
           exit 0
