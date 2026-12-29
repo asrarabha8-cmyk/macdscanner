@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شراء الهبوط، ليلة وحدة</title>
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#17232e;--dim:#5b6975;--line:#dde3e8;--up:#0b7a4b;--down:#b3261e;--key:#1d4f7c}
+@media(prefers-color-scheme:dark){:root{--bg:#0f161c;--card:#18222b;--ink:#e8eef3;--dim:#9aa9b5;--line:#2a3742;--up:#4cc38a;--down:#ff8a80;--key:#8bbdea}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 system-ui,"Segoe UI",Tahoma,sans-serif}
+main{max-width:720px;margin:auto;padding:24px 16px 48px}h1{font-size:26px;line-height:1.3;margin:0 0 4px}h2{font-size:19px;margin:32px 0 8px}p{margin:0 0 12px}.dim{color:var(--dim);font-size:15px}
+.now{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:20px 0}.big{font-size:30px;font-weight:700;line-height:1.3}
+.bar{height:8px;background:var(--line);border-radius:4px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--key)}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{padding:8px 6px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--dim);font-size:14px;font-weight:600}
+.up{color:var(--up)}.down{color:var(--down)}ol{margin:0;padding-inline-start:22px}bdi{direction:ltr;unicode-bidi:isolate}
+</style></head><body><main>
+<h1>شراء الهبوط، ليلة وحدة</h1><p class="dim">تجربة على الورق، بدون أوامر حقيقية. SPY وQQQ.</p>
+<div class="now"><div class="big" id="avg">…</div><p id="sum" class="dim"></p><div class="bar"><i id="fill" style="width:0"></i></div></div>
+<h2>آخر قراءة</h2><p id="last" class="dim">أول قراءة قبل إغلاق السوق القادم.</p>
+<h2>الصفقات</h2><div class="scroll" id="list"></div>
+<h2>القاعدة</h2><ol><li>السعر قبل الإغلاق فوق متوسط 200 يوم.</li><li>مؤشر RSI بإعداد 2 تحت 10.</li><li>شراء كول على السعر الحالي، ينتهي الجلسة القادمة، الساعة <bdi>15:55</bdi> بتوقيت نيويورك.</li><li>البيع الساعة <bdi>9:35</bdi> الجلسة القادمة. ما فيه وقف.</li></ol>
+<h2>الحكم بعد 30 ليلة</h2><p>إذا كان متوسط الليلة سالب، نوقف الطريقة. إذا كان موجب، القرار لصاحبه. نحسب SPY، وإذا ما كانت عليه إشارة نحسب QQQ.</p>
+<h2>اختبار آخر سنتين</h2><div class="scroll"><table><tr><th></th><th>الصفقات</th><th>الربح</th><th>المتوسط</th><th>أكبر نزول</th></tr><tr><td>SPY</td><td>35</td><td>60%</td><td><bdi>+37$</bdi></td><td>378$</td></tr><tr><td>QQQ</td><td>41</td><td>51%</td><td><bdi>+77$</bdi></td><td>611$</td></tr></table></div>
+<p class="dim">بعد الرسوم. الشراء في أيام عادية كسب 24 إلى 27$ لأن السوق كان صاعد، والعينة صغيرة. ليست توصية.</p>
+</main><script>
+const $=i=>document.getElementById(i),m=v=>`<bdi class="${v>0?'up':'down'}">${v>0?'+':''}${Math.round(v)}$</bdi>`;
+fetch('data/trades.json?'+Date.now()).then(r=>r.json()).then(d=>{
+ const n={};d.trades.filter(t=>t.pnl!=null).forEach(t=>{if(!n[t.date]||t.symbol==='SPY')n[t.date]=t});
+ const v=Object.values(n).map(t=>t.pnl),s=v.reduce((a,b)=>a+b,0);
+ $('avg').innerHTML=v.length?`متوسط الليلة ${m(s/v.length)}`:'ننتظر أول إشارة';
+ $('sum').innerHTML=`${v.length} من 30 ليلة`+(v.length?`، ربح ${v.filter(x=>x>0).length}، والمجموع ${m(s)}`:'');$('fill').style.width=Math.min(100,v.length/30*100)+'%';
+ if(d.last)$('last').innerHTML=`${d.last.date}: `+['SPY','QQQ'].map(k=>`${k} <bdi>RSI ${d.last[k].rsi}</bdi> ${d.last[k].signal?'(إشارة)':'(ما فيه إشارة)'}`).join('، ');
+ $('list').innerHTML=d.trades.length?'<table><tr><th>التاريخ</th><th>العقد</th><th>شراء</th><th>بيع</th><th>النتيجة</th></tr>'+d.trades.slice().reverse().map(t=>`<tr><td>${t.date}</td><td><bdi>${t.symbol} ${t.strike}C</bdi></td><td>${t.entry?Math.round(t.entry*100)+'$':'-'}</td><td>${t.entry?Math.round(t.exit*100)+'$':'-'}</td><td>${t.pnl!=null?m(t.pnl):t.void?'بدون سعر':'مفتوحة'}</td></tr>`).join('')+'</table>':'<p class="dim">ما فيه صفقات للحين.</p>';
+}).catch(()=>{$('avg').textContent='تعذر تحميل البيانات. حدّث الصفحة.'});
+</script></body></html>
