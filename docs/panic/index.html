@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مقياس الذعر</title>
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#17232e;--dim:#5b6975;--line:#dde3e8;--up:#0b7a4b;--down:#b3261e;--key:#1d4f7c}
+@media(prefers-color-scheme:dark){:root{--bg:#0f161c;--card:#18222b;--ink:#e8eef3;--dim:#9aa9b5;--line:#2a3742;--up:#4cc38a;--down:#ff8a80;--key:#8bbdea}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 system-ui,"Segoe UI",Tahoma,sans-serif}
+main{max-width:720px;margin:auto;padding:24px 16px 48px}h1{font-size:26px;line-height:1.3;margin:0 0 4px}h2{font-size:19px;margin:32px 0 8px}p{margin:0 0 12px}.dim{color:var(--dim);font-size:15px}
+.now{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:20px 0}.big{font-size:30px;font-weight:700;line-height:1.3}
+.bar{height:8px;background:var(--line);border-radius:4px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--key)}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{padding:8px 6px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--dim);font-size:14px;font-weight:600}
+.up{color:var(--up)}.down{color:var(--down)}ol{margin:0;padding-inline-start:22px}bdi{direction:ltr;unicode-bidi:isolate}
+</style>
+</head><body><main>
+<h1>مقياس الذعر</h1><p class="dim">عقود سنة نشتريها وقت خوف السوق. تجربة على الورق، بدون أوامر حقيقية.</p>
+<div class="now"><div class="big" id="count">…</div><p id="state" class="dim"></p><div class="bar"><i id="fill" style="width:0"></i></div></div>
+<h2>الشركات النازلة الحين</h2><p id="names" class="dim">تظهر بعد إغلاق آخر جلسة في الأسبوع.</p>
+<h2>الصناديق</h2><div class="scroll" id="funds"></div>
+<h2>الشركات</h2><div class="scroll" id="others"></div>
+<h2>الإشارات</h2><div class="scroll"><table><tr><th>التنبيه</th><th>الشرط</th><th>وش تسوي</th></tr><tr><td>⚪ استعد</td><td>5 شركات تحت 30</td><td>جهّز الكاش</td></tr><tr><td>🟡 مبكر</td><td>8 شركات تحت 33</td><td>مبلغ صغير</td></tr><tr><td>🔴 ذعر</td><td>8 شركات تحت 30</td><td>الدفعة الأولى</td></tr><tr><td>🔴🔴</td><td>11 شركة تحت 30</td><td>الدفعة الثانية</td></tr><tr><td>🔴🔴🔴</td><td>16 شركة تحت 30</td><td>الدفعة الثالثة</td></tr></table></div>
+<p class="dim">المقياس: RSI الأسبوعي لـ 80 شركة كبيرة. نبيع النص عند +100%، والباقي قبل نهاية العقد بشهر.</p>
+<h2>الاختبار من 2007 (إشارة 🔴)</h2><div class="scroll"><table><tr><th></th><th>الإشارات</th><th>الفوز</th><th>المتوسط</th><th>شراء في أي أسبوع</th></tr><tr><td>SPY</td><td>10</td><td>80%</td><td><bdi>+96%</bdi></td><td><bdi>+60%</bdi></td></tr><tr><td>QQQ</td><td>10</td><td>80%</td><td><bdi>+99%</bdi></td><td><bdi>+89%</bdi></td></tr><tr><td>SMH</td><td>10</td><td>70%</td><td><bdi>+145%</bdi></td><td><bdi>+82%</bdi></td></tr></table></div>
+<p class="dim">أسعار العقود القديمة محسوبة، والعقود الحقيقية أغلى، فالربح الفعلي أقل. إشارتين 2008 خسرت العقد كله تقريبًا. ليست توصية.</p>
+</main><script>
+const $=i=>document.getElementById(i),m=v=>v==null?'-':`<bdi class="${v>0?'up':'down'}">${v>0?'+':''}${Math.round(v)}%</bdi>`,T={yellow:'🟡',red:'🔴',red2:'🔴🔴',red3:'🔴🔴🔴'};
+const tb=l=>l.length?'<table><tr><th></th><th>العقد</th><th>الشراء</th><th>السعر</th><th>الحين / النتيجة</th><th>أعلى</th><th>أدنى</th><th>يوم +100%</th></tr>'+l.slice().reverse().map(t=>`<tr><td>${T[t.level]}</td><td><bdi>${t.symbol} ${t.strike}C ${t.expiry}</bdi></td><td>${t.entry_day||t.buy_day}</td><td>${Math.round((t.entry||t.estimate)*100)}$</td><td>${t.void?'بدون سعر':m(t.pct??t.now)}${t.pct!=null?' ✔':''}</td><td>${m(t.top)}</td><td>${m(t.low)}</td><td>${t.day100??'-'}</td></tr>`).join('')+'</table>':'<p class="dim">ما فيه صفقات للحين.</p>';
+fetch('data/trades.json?'+Date.now()).then(r=>r.json()).then(d=>{
+ const l=d.last,n=l?l.below30.length:0;$('count').textContent=l?`${n} من ${l.stocks} شركة تحت 30`:'أول قراءة آخر الأسبوع';
+ if(l){const y=l.below33.length;$('state').textContent=`${l.date}: `+(n>=16?'ذعر قوي':n>=11?'الذعر زاد':n>=8?'ذعر':y>=8?'إشارة مبكرة':n>=5?'استعد':'السوق هادي، ما فيه إشارة')+` (تحت 33: ${y})`;$('names').innerHTML=l.below33.length?`<bdi>${l.below33.join(', ')}</bdi>`:'ولا شركة.'}
+ $('fill').style.width=Math.min(100,n/16*100)+'%';$('funds').innerHTML=tb(d.trades.filter(t=>t.fund));$('others').innerHTML=tb(d.trades.filter(t=>!t.fund));
+}).catch(()=>{$('count').textContent='تعذر تحميل البيانات. حدّث الصفحة.'});
+</script></body></html>

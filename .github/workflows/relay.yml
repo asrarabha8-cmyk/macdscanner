@@ -39,6 +39,8 @@ jobs:
           # Quiet Condor (paper): one weekly look in the session (two tries a day, the bot runs once a week), prices after the close.
           if win 1500 1515 || win 1515 1530; then start condor.yml -f 'inputs[mode]=alert'; fi
           if win 1700 1715 || win 1815 1830; then start condor.yml -f 'inputs[mode]=score'; fi
+          # Panic Calls (paper): every evening it follows open trades; after the last session of the week it counts oversold companies.
+          if win 1715 1730 || win 1830 1845; then start panic.yml; fi
           # Gap Fade Watch: after the daily data is published.
           if win 1745 1800; then start gap_fade.yml; fi
           exit 0
