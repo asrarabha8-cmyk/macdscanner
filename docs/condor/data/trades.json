@@ -1,1 +1,87 @@
-{"start":"2026-12-29","runs":[],"trades":[]}
+{
+ "start": "2026-12-29",
+ "runs": [
+  "2026-12-29"
+ ],
+ "trades": [],
+ "last": {
+  "date": "2026-12-29",
+  "notes": {
+   "KO": "earnings",
+   "PG": "earnings",
+   "JNJ": "earnings",
+   "WMT": "earnings",
+   "PEP": "earnings",
+   "MCD": "earnings",
+   "VZ": "earnings",
+   "CL": "earnings",
+   "DUK": "earnings",
+   "SO": "earnings",
+   "MRK": "earnings",
+   "BRK.B": "earnings"
+  },
+  "coming": [
+   [
+    "2026-12-31",
+    "PEP",
+    true
+   ],
+   [
+    "2027-01-22",
+    "PG",
+    false
+   ],
+   [
+    "2027-01-26",
+    "JNJ",
+    false
+   ],
+   [
+    "2027-01-28",
+    "SO",
+    true
+   ],
+   [
+    "2027-01-28",
+    "VZ",
+    false
+   ],
+   [
+    "2027-01-29",
+    "CL",
+    false
+   ],
+   [
+    "2027-01-30",
+    "BRK.B",
+    true
+   ],
+   [
+    "2027-02-02",
+    "MRK",
+    false
+   ],
+   [
+    "2027-02-09",
+    "DUK",
+    false
+   ],
+   [
+    "2027-02-09",
+    "KO",
+    false
+   ],
+   [
+    "2027-02-11",
+    "MCD",
+    false
+   ],
+   [
+    "2027-02-18",
+    "WMT",
+    false
+   ]
+  ]
+ },
+ "updated": "2026-12-29T20:01Z"
+}
