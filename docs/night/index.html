@@ -16,6 +16,7 @@ main{max-width:720px;margin:auto;padding:24px 16px 48px}h1{font-size:26px;line-h
 <h2>آخر قراءة</h2><p id="last" class="dim">أول قراءة قبل إغلاق السوق القادم.</p>
 <h2>الصفقات</h2><div class="scroll" id="list"></div>
 <h2>القاعدة</h2><ol><li>السعر قبل الإغلاق فوق متوسط 200 يوم.</li><li>مؤشر RSI بإعداد 2 تحت 10.</li><li>شراء كول على السعر الحالي، ينتهي الجلسة القادمة، الساعة <bdi>15:55</bdi> بتوقيت نيويورك.</li><li>البيع الساعة <bdi>9:35</bdi> الجلسة القادمة. ما فيه وقف.</li></ol>
+<p class="dim">عمود «لين الظهر»: نفس الصفقة لو انتظرنا إلى <bdi>12:00</bdi> نيويورك، بهدف +200% ووقف -50%. نقارنه فقط.</p>
 <h2>الحكم بعد 30 ليلة</h2><p>إذا كان متوسط الليلة سالب، نوقف الطريقة. إذا كان موجب، القرار لصاحبه. نحسب SPY، وإذا ما كانت عليه إشارة نحسب QQQ.</p>
 <h2>اختبار آخر سنتين</h2><div class="scroll"><table><tr><th></th><th>الصفقات</th><th>الربح</th><th>المتوسط</th><th>أكبر نزول</th></tr><tr><td>SPY</td><td>35</td><td>60%</td><td><bdi>+37$</bdi></td><td>378$</td></tr><tr><td>QQQ</td><td>41</td><td>51%</td><td><bdi>+77$</bdi></td><td>611$</td></tr></table></div>
 <p class="dim">بعد الرسوم. نفس الشراء كل يوم بدون إشارة كسب 2 إلى 10$ بالمتوسط. العينة صغيرة. ليست توصية.</p>
@@ -27,6 +28,6 @@ fetch('data/trades.json?'+Date.now()).then(r=>r.json()).then(d=>{
  $('avg').innerHTML=v.length?`متوسط الليلة ${m(s/v.length)}`:'ننتظر أول إشارة';
  $('sum').innerHTML=`${v.length} من 30 ليلة`+(v.length?`، ربح ${v.filter(x=>x>0).length}، والمجموع ${m(s)}`:'');$('fill').style.width=Math.min(100,v.length/30*100)+'%';
  if(d.last)$('last').innerHTML=`${d.last.date}: `+['SPY','QQQ'].map(k=>`${k} <bdi>RSI ${d.last[k].rsi}</bdi> ${d.last[k].signal?'(إشارة)':'(ما فيه إشارة)'}`).join('، ');
- $('list').innerHTML=d.trades.length?'<table><tr><th>التاريخ</th><th>العقد</th><th>شراء</th><th>بيع</th><th>النتيجة</th></tr>'+d.trades.slice().reverse().map(t=>`<tr><td>${t.date}</td><td><bdi>${t.symbol} ${t.strike}C</bdi></td><td>${t.entry?Math.round(t.entry*100)+'$':'-'}</td><td>${t.entry?Math.round(t.exit*100)+'$':'-'}</td><td>${t.pnl!=null?m(t.pnl):t.void?'بدون سعر':'مفتوحة'}</td></tr>`).join('')+'</table>':'<p class="dim">ما فيه صفقات للحين.</p>';
+ $('list').innerHTML=d.trades.length?'<table><tr><th>التاريخ</th><th>العقد</th><th>شراء</th><th>بيع</th><th>النتيجة</th><th>أعلى / أدنى</th><th>لين الظهر</th></tr>'+d.trades.slice().reverse().map(t=>`<tr><td>${t.date}</td><td><bdi>${t.symbol} ${t.strike}C</bdi></td><td>${t.entry?Math.round(t.entry*100)+'$':'-'}</td><td>${t.entry?Math.round(t.exit*100)+'$':'-'}</td><td>${t.pnl!=null?m(t.pnl):t.void?'بدون سعر':'مفتوحة'}</td><td>${t.peak!=null?`<bdi>${Math.round(t.peak*100)}$ / ${Math.round(t.low*100)}$</bdi>`:'-'}</td><td>${t.pnl_noon!=null?m(t.pnl_noon):'-'}</td></tr>`).join('')+'</table>':'<p class="dim">ما فيه صفقات للحين.</p>';
 }).catch(()=>{$('avg').textContent='تعذر تحميل البيانات. حدّث الصفحة.'});
 </script></body></html>

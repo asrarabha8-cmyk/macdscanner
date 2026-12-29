@@ -92,6 +92,22 @@ def bar_open(bars, day, first, last):
     return float(picked.o.iloc[0]) if len(picked) else None
 
 
+def path(bars, day, entry):
+    """Best and worst value of the contract in the sale session (5-minute closes, 09:35 to 15:50), and a second paper exit:
+    target +200%, stop -50%, otherwise sold at 12:00 (fixed 2026-12-29 from phscanner excursion_test)."""
+    session = bars[bars.index.date == day].between_time("09:35", "15:49")
+    if session.empty:
+        return {}
+    value = session.c - SLIP
+    top, bottom = value.idxmax(), value.idxmin()
+    morning = value.between_time("09:35", "11:59")
+    hit = morning[(morning >= 3 * entry) | (morning <= 0.5 * entry)]
+    chosen = hit.iloc[0] if len(hit) else (morning.iloc[-1] if len(morning) else value.iloc[0])
+    clock = lambda stamp: f"{stamp:%H:%M}"
+    return {"peak": round(float(value.max()), 2), "peak_time": clock(top), "low": round(float(max(value.min(), 0)), 2), "low_time": clock(bottom),
+            "pnl_noon": round((max(float(chosen), 0) - entry) * 100 - FEE, 2)}
+
+
 def rsi2(close):
     delta = close.diff()
     gain = delta.clip(lower=0).ewm(alpha=0.5, adjust=False).mean().iloc[-1]
@@ -267,11 +283,15 @@ def score(store, day):
         trade["entry"], trade["exit"] = round(buy + SLIP, 2), round(max(sale - SLIP, 0), 2)
         trade["pnl"] = round((trade["exit"] - trade["entry"]) * 100 - FEE, 2)
         trade["pct"] = round(trade["pnl"] / trade["entry"], 1)
+        trade.update(path(bars, sell_day, trade["entry"]))
         done.append(trade)
     if done:
         lines = ["🌙 نتيجة شراء الهبوط (ورقي)", ""]
         for trade in done:
             lines.append(f"{'✅' if trade['pnl'] > 0 else '❌'} {trade['symbol']} كول {trade['strike']}: {trade['entry'] * 100:.0f}$ ← {trade['exit'] * 100:.0f}$ | {trade['pnl']:+.0f}$ ({trade['pct']:+.0f}%)")
+            if "peak" in trade:
+                lines.append(f"   أعلى قيمة {trade['peak'] * 100:.0f}$ الساعة {riyadh(dt.date.fromisoformat(trade['sell_day']), trade['peak_time'])} | أدنى {trade['low'] * 100:.0f}$")
+                lines.append(f"   لو انتظرت لين {riyadh(dt.date.fromisoformat(trade['sell_day']), '12:00')} (هدف +200%، وقف -50%): {trade['pnl_noon']:+.0f}$")
         if not REPLAY:
             results = [trade["pnl"] for trade in nights(store)]
             lines += ["", f"المجموع: {len(results)} من {TARGET} ليلة | ربح {sum(value > 0 for value in results)} | المتوسط {sum(results) / len(results):+.0f}$ لليلة"]
