@@ -36,6 +36,9 @@ jobs:
           if win 1645 1700 || win 1800 1815; then start night_dip.yml -f 'inputs[mode]=score'; fi
           # Cardwell XSP (paper): every 15 minutes in the session, then twice after the close for the real prices.
           if win 945 1615 || win 1645 1700 || win 1800 1815; then start cardwell.yml; fi
+          # Quiet Condor (paper): one weekly look in the session (two tries a day, the bot runs once a week), prices after the close.
+          if win 1500 1515 || win 1515 1530; then start condor.yml -f 'inputs[mode]=alert'; fi
+          if win 1700 1715 || win 1815 1830; then start condor.yml -f 'inputs[mode]=score'; fi
           # Gap Fade Watch: after the daily data is published.
           if win 1745 1800; then start gap_fade.yml; fi
           exit 0

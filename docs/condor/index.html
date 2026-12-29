@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كوندور الشهرين</title>
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#17232e;--dim:#5b6975;--line:#dde3e8;--up:#0b7a4b;--down:#b3261e;--key:#1d4f7c}
+@media(prefers-color-scheme:dark){:root{--bg:#0f161c;--card:#18222b;--ink:#e8eef3;--dim:#9aa9b5;--line:#2a3742;--up:#4cc38a;--down:#ff8a80;--key:#8bbdea}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 system-ui,"Segoe UI",Tahoma,sans-serif}
+main{max-width:720px;margin:auto;padding:24px 16px 48px}h1{font-size:26px;line-height:1.3;margin:0 0 4px}h2{font-size:19px;margin:32px 0 8px}p{margin:0 0 12px}.dim{color:var(--dim);font-size:15px}
+.now{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:20px 0}.big{font-size:30px;font-weight:700;line-height:1.3}
+.bar{height:8px;background:var(--line);border-radius:4px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--key)}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{padding:8px 6px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--dim);font-size:14px;font-weight:600}
+.up{color:var(--up)}.down{color:var(--down)}ol{margin:0;padding-inline-start:22px}bdi{direction:ltr;unicode-bidi:isolate}
+</style>
+</head><body><main>
+<h1>كوندور الشهرين</h1><p class="dim">تجربة على الورق، بدون أوامر حقيقية. 12 سهم ثقيل.</p>
+<div class="now"><div class="big" id="avg">…</div><p id="sum" class="dim"></p><div class="bar"><i id="fill" style="width:0"></i></div></div>
+<h2>الصفقات المفتوحة</h2><div class="scroll" id="open"></div>
+<h2>الصفقات المنتهية</h2><div class="scroll" id="done"></div>
+<h2>إعلانات الأرباح الجاية</h2><p id="coming" class="dim">تظهر بعد أول قراءة.</p>
+<h2>القاعدة</h2><ol><li>مرة كل أسبوع، نختار عقد ينتهي بعد شهرين تقريبًا.</li><li>ندخل فقط إذا ما فيه إعلان أرباح قبل انتهاء العقد.</li><li>نبيع بوت تحت السعر وكول فوقه، ونشتري أبعد منهم للحماية.</li><li>نمسك للنهاية. ما فيه وقف، والخسارة محدودة من البداية.</li><li>صفقة وحدة لكل سهم.</li></ol>
+<p class="dim">عمود «نص الربح»: نفس الصفقة لو قفلناها عند نص الربح. نقارنه فقط.</p>
+<h2>الحكم بعد 30 صفقة</h2><p>إذا كان المتوسط سالب، نوقف الطريقة. إذا كان موجب، القرار لصاحبه.</p>
+<h2>اختبار آخر سنتين</h2><div class="scroll"><table><tr><th></th><th>الصفقات</th><th>الربح</th><th>المتوسط</th></tr><tr><td>بدون إعلان أرباح</td><td>207</td><td>78%</td><td><bdi>+55$</bdi></td></tr><tr><td>صفقة وحدة لكل سهم</td><td>75</td><td>80%</td><td><bdi>+63$</bdi></td></tr><tr><td>وفيها إعلان أرباح</td><td>370</td><td>-</td><td><bdi>-8$</bdi></td></tr></table></div>
+<p class="dim">بعد الرسوم. أعلى ربح بالمتوسط 182$ مقابل مخاطرة 573$، وأسوأ صفقة <bdi>-847$</bdi>. المدة ما فيها سوق هابط طويل. ليست توصية.</p>
+</main><script>
+const $=i=>document.getElementById(i),m=v=>`<bdi class="${v>0?'up':'down'}">${v>0?'+':''}${Math.round(v)}$</bdi>`,d$=v=>Math.round(v*100)+'$';
+const N={KO:'كوكاكولا',PG:'بروكتر',JNJ:'جونسون',WMT:'وول مارت',PEP:'بيبسي',MCD:'ماكدونالدز',VZ:'فيرايزون',CL:'كولجيت',DUK:'ديوك',SO:'ساوذرن',MRK:'ميرك','BRK.B':'بيركشاير'};
+const none='<p class="dim">ما فيه صفقات للحين.</p>',zone=t=>`<bdi>${t.strikes[0]} - ${t.strikes[2]}</bdi>`;
+fetch('data/trades.json?'+Date.now()).then(r=>r.json()).then(d=>{
+ const c=d.trades.filter(t=>t.pnl!=null),o=d.trades.filter(t=>t.pnl==null&&!t.void),s=c.reduce((a,t)=>a+t.pnl,0);
+ $('avg').innerHTML=c.length?`متوسط الصفقة ${m(s/c.length)}`:o.length?`${o.length} صفقات مفتوحة`:'ننتظر أول صفقة';
+ $('sum').innerHTML=`اكتمل ${c.length} من 30`+(c.length?`، ربح ${c.filter(t=>t.pnl>0).length}، والمجموع ${m(s)}`:'');$('fill').style.width=Math.min(100,c.length/30*100)+'%';
+ $('open').innerHTML=o.length?'<table><tr><th>السهم</th><th>منطقة الربح</th><th>ينتهي</th><th>استلمنا</th><th>لو قفلنا الحين</th><th>أحسن / أسوأ</th></tr>'+o.map(t=>`<tr><td>${N[t.symbol]}</td><td>${zone(t)}</td><td>${t.expiry}</td><td>${d$(t.credit||t.estimate)}</td><td>${t.now!=null?m(t.now):'-'}</td><td>${t.best!=null?m(t.best)+' / '+m(t.worst):'-'}</td></tr>`).join('')+'</table>':none;
+ $('done').innerHTML=c.length?'<table><tr><th>السهم</th><th>الدخول</th><th>منطقة الربح</th><th>القفل</th><th>النتيجة</th><th>نص الربح</th><th>أحسن / أسوأ</th></tr>'+c.slice().reverse().map(t=>`<tr><td>${N[t.symbol]}</td><td>${t.date}</td><td>${zone(t)}</td><td>${t.final.toFixed(2)}</td><td>${m(t.pnl)}</td><td>${m(t.half)}</td><td>${t.best!=null?m(t.best)+' / '+m(t.worst):'-'}</td></tr>`).join('')+'</table>':none;
+ if(d.last)$('coming').innerHTML=d.last.coming.map(x=>`${N[x[1]]} <bdi>${x[0]}</bdi>${x[2]?' (تقريبًا)':''}`).join('، ');
+}).catch(()=>{$('avg').textContent='تعذر تحميل البيانات. حدّث الصفحة.'});
+</script></body></html>
