@@ -1,5 +1,5 @@
 """Follows hand-made paper plans built from option spreads, on real closing prices. This script never sends orders.
-Plans live in docs/plans/data/plans.json. Fees: $2 a contract to buy and $2 to sell. Value = what the open parts would bring at the close, after fees."""
+Plans live in docs/plans/data/plans.json. Fees: $2 to buy and $2 to sell for the whole plan (the owner's broker). Value = what the open parts would bring at the close, after fees."""
 import datetime as dt
 import json
 import sys
@@ -35,9 +35,9 @@ def update(plan, today):
             final, sign = stock[ended[0]], 1 if part["kind"] == "C" else -1
             worth = lambda strike: max(sign * (final - strike), 0)
             value[ended] = worth(part["buy"]) - worth(part["sell"])
-        fees = pd.Series([0 if day >= expiry else 2 * FEE for day in stock.index], index=stock.index)
-        money = (value * 100 - fees).clip(lower=0)
+        money = value * 100
         part["now"], total = round(float(money.iloc[-1])), total + money
+    total = (total - FEE).clip(lower=0)                  # one sale fee for the whole plan
     after = total[total.index > start]
     paid = plan["paid"]
     plan.update(stock=round(float(stock.iloc[-1]), 2), asof=str(stock.index[-1]), now=round(float(total.iloc[-1])))

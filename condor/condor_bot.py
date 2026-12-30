@@ -52,7 +52,8 @@ def api(path, **query):
 
 def closes(symbol, first, last):
     rows = api(f"/v2/aggs/ticker/{symbol}/range/1/day/{first}/{last}", adjusted="false", sort="asc", limit=500)
-    return {dt.datetime.fromtimestamp(row["t"] / 1000, NY).date(): float(row["c"]) for row in rows}
+    # daily bars are stamped 04:00/05:00 UTC, and since late 2026 stocks at 02:00 UTC: the UTC date is the session in every case
+    return {dt.datetime.fromtimestamp(row["t"] / 1000, dt.timezone.utc).date(): float(row["c"]) for row in rows}
 
 
 def last_trades(ticker, first, last):
