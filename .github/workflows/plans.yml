@@ -1,0 +1,35 @@
+name: Paper Plans
+
+# Started by relay.yml after the close. Paper only.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [plans/**]
+permissions:
+  contents: write
+concurrency:
+  group: paper-plans
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q yfinance pandas lxml
+      - env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+          POLYGON_API_KEY: ${{ secrets.POLYGON_API_KEY }}
+        run: python -u plans/plans_bot.py
+      - run: |
+          git config user.name "plans-bot"
+          git config user.email "plans-bot@users.noreply.github.com"
+          git add docs/plans/data
+          git diff --cached --quiet && exit 0
+          git commit -m "plans log $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
