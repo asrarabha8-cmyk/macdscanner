@@ -4,7 +4,7 @@ date,sym,gap_pct,close,dollar_vol_m,tier,entry_open,chg5,chg10,chg20,race,done
 2026-11-24,ANF,13.1,168.1,208.7,large,165.58,13.0,5.41,13.8,squeeze,True
 2026-11-27,KSTR,13.4,19.25,22.0,mid,19.9,-2.56,-2.16,-12.81,faded,True
 2026-11-30,SLGL,210.2,193.84,24.7,mid,191.74,11.38,10.74,34.8,squeeze,True
-2026-12-01,JEM,112.7,280.6,49.3,mid,425.6,-97.54,-97.77,,squeeze,False
+2026-12-01,JEM,112.7,280.6,49.3,mid,425.6,-97.54,-97.77,-99.21,squeeze,True
 2026-11-30,SMMT,61.1,20.41,167.4,large,19.99,42.52,15.06,7.55,squeeze,True
 2026-12-02,JEM,51.7,638.8,132.8,large,435.0,-97.19,-98.08,,faded,False
 2026-12-09,MBX,39.8,80.38,61.5,mid,79.5,5.01,-12.72,,faded,False
@@ -14,7 +14,7 @@ date,sym,gap_pct,close,dollar_vol_m,tier,entry_open,chg5,chg10,chg20,race,done
 2026-12-09,CHWY,20.1,26.38,228.4,large,26.6,-4.02,1.09,,,False
 2026-12-09,AVAV,18.2,140.05,221.3,large,140.01,-11.82,-1.81,,faded,False
 2026-12-09,DNTH,16.9,98.09,112.6,large,97.0,6.57,5.38,,,False
-2026-12-01,CBRS,16.0,116.77,1541.2,large,113.84,-15.5,-4.28,,squeeze,False
+2026-12-01,CBRS,16.0,116.77,1541.2,large,113.84,-15.5,-4.28,0.3,squeeze,True
 2026-12-21,ASTS,15.8,32.83,599.0,large,32.56,-18.7,,,faded,False
 2026-12-09,NAVN,15.1,33.84,98.1,mid,32.47,-0.34,-0.34,,,False
 2026-12-16,ALKS,14.7,67.91,141.8,large,68.45,-3.16,,,,False
@@ -25,5 +25,6 @@ date,sym,gap_pct,close,dollar_vol_m,tier,entry_open,chg5,chg10,chg20,race,done
 2026-12-14,ORKA,11.3,109.37,142.9,large,109.95,7.39,6.32,,,False
 2026-12-03,NTSK,11.3,37.03,282.1,large,36.14,-4.7,-0.28,,faded,False
 2026-11-30,SHAZ,10.6,21.62,62.9,mid,22.28,-3.19,1.46,36.94,squeeze,True
-2026-12-03,PANW,10.3,461.91,3746.8,large,461.29,-4.81,1.02,,,False
-2026-12-29,IONX,16.9,10.12,32.0,mid,,,,,,False
+2026-12-03,PANW,10.3,461.91,3746.8,large,461.29,-4.81,1.02,,squeeze,False
+2026-12-29,IONX,16.9,10.12,32.0,mid,10.65,,,,,False
+2026-12-30,JLHL,53.6,19.12,20.0,mid,,,,,,False
