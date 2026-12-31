@@ -27,17 +27,27 @@
     "strike": 716,
     "expiry": "2026-12-31",
     "quote": 0.28,
-    "buy": null,
-    "sell": null,
-    "pnl": null,
-    "peak": null
+    "buy": 0.22,
+    "sell": 0.18,
+    "pnl": -5.3,
+    "peak": 0.39
    },
-   "top": 32.1,
-   "top_at": "2026-12-30T14:35:00-05:00",
+   "top": 159.7,
+   "top_at": "2026-12-31T12:50:00-05:00",
    "low": -6.8,
    "low_at": "2026-12-30T15:45:00-05:00",
-   "now": -5.3,
-   "path_done": false
+   "now": 81.6,
+   "path_done": false,
+   "rule": {
+    "pct": 103.2,
+    "pnl": 471.7,
+    "at": "2026-12-31T11:10:00-05:00",
+    "why": "target"
+   },
+   "sell2": 7.02,
+   "pnl2": 243.7,
+   "sell3": 8.1,
+   "pnl3": 351.7
   }
  ],
  "last": {
