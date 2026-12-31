@@ -1,6 +1,40 @@
 {
  "start": "2026-12-30",
- "runs": [],
- "trades": [],
- "updated": "2026-12-30T23:45Z"
+ "runs": [
+  "2026-12-31"
+ ],
+ "trades": [
+  {
+   "date": "2026-12-31",
+   "buy_day": "2027-01-04",
+   "symbol": "ABT",
+   "ticker": "O:ABT270521C00110000",
+   "strike": 110,
+   "expiry": "2027-05-21",
+   "price": 110.01,
+   "estimate": 8.12,
+   "entry": null,
+   "pct": null
+  },
+  {
+   "date": "2026-12-31",
+   "buy_day": "2027-01-04",
+   "symbol": "CMCSA",
+   "ticker": "O:CMCSA270416C00027000",
+   "strike": 27,
+   "expiry": "2027-04-16",
+   "price": 27.27,
+   "estimate": 1.89,
+   "entry": null,
+   "pct": null
+  }
+ ],
+ "updated": "2026-12-31T22:31Z",
+ "last": {
+  "date": "2026-12-31",
+  "crosses": [
+   "ABT",
+   "CMCSA"
+  ]
+ }
 }
