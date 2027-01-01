@@ -16,7 +16,7 @@
    "pct": -55.9
   }
  },
- "updated": "2026-12-31T01:54Z",
+ "updated": "2027-01-01T01:37Z",
  "trades": [
   {
    "symbol": "SPY",
@@ -542,7 +542,7 @@
    "kind": "backfill",
    "status": "closed",
    "exit_date": "2021-11-29",
-   "exit": 387.24,
+   "exit": 387.25,
    "pct": 2.16,
    "days": 1
   },
