@@ -1,0 +1,1455 @@
+{
+ "generated_at": "2027-01-01T12:09:49+00:00",
+ "cycle": "2027-01",
+ "universe_size": 1501,
+ "stage1_candidates": 693,
+ "stage2_evaluated": 300,
+ "shortlist_size": 25,
+ "thresholds": {
+  "min_dollar_volume": 5000000,
+  "min_market_cap": 300000000,
+  "drawdown_min": 0.2,
+  "gross_margin_pass": 0.4,
+  "rev_growth_pass": 0.15,
+  "runway_pass_quarters": 8
+ },
+ "automated_questions": [
+  3,
+  4,
+  6
+ ],
+ "manual_questions": [
+  1,
+  2,
+  5
+ ],
+ "shortlist": [
+  {
+   "ticker": "APO",
+   "price": 112.75,
+   "high52": 150.08,
+   "drawdown": 0.249,
+   "dollar_vol": 423821711,
+   "name": "Apollo Global Management, Inc. ",
+   "sector": "Financial Services",
+   "market_cap": 66571272192,
+   "dilution": 0.0202,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.2273,
+   "rev_growth_streak": 2,
+   "gross_margin": 0.9019,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +23% بهامش 90% — 2/3 فترة سنوي"
+   ],
+   "net_cash": 6533000000,
+   "fcf_quarter": 136000000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 10.52,
+   "hist_pe_3y": 15.7,
+   "fair_value": 165.35,
+   "gap_pct": 0.467,
+   "auto_score": 2.0,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
+  },
+  {
+   "ticker": "EVR",
+   "price": 271.4,
+   "high52": 378.83,
+   "drawdown": 0.284,
+   "dollar_vol": 132896735,
+   "name": "Evercore Inc.",
+   "sector": "Financial Services",
+   "market_cap": 10307978240,
+   "dilution": -0.0142,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.2949,
+   "rev_growth_streak": 2,
+   "gross_margin": 0.9374,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +29% بهامش 94% — 2/3 فترة سنوي"
+   ],
+   "net_cash": 260132000,
+   "fcf_quarter": 640754000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 21.21,
+   "hist_pe_3y": 18.7,
+   "fair_value": 396.96,
+   "gap_pct": 0.463,
+   "auto_score": 2.0,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
+  },
+  {
+   "ticker": "RMBS",
+   "price": 92.99,
+   "high52": 170.66,
+   "drawdown": 0.455,
+   "dollar_vol": 137999849,
+   "name": "Rambus, Inc.",
+   "sector": "Technology",
+   "market_cap": 9958855680,
+   "dilution": -0.0064,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.2713,
+   "rev_growth_streak": 2,
+   "gross_margin": 0.783,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +27% بهامش 78% — 2/3 فترة سنوي"
+   ],
+   "net_cash": 90314000,
+   "fcf_quarter": 95879000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 3.9,
+   "hist_pe_3y": 32.5,
+   "fair_value": 126.76,
+   "gap_pct": 0.363,
+   "auto_score": 2.0,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
+  },
+  {
+   "ticker": "NEM",
+   "price": 105.95,
+   "high52": 134.51,
+   "drawdown": 0.212,
+   "dollar_vol": 722313548,
+   "name": "Newmont Corporation",
+   "sector": "Basic Materials",
+   "market_cap": 110102519808,
+   "dilution": -0.0358,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.2134,
+   "rev_growth_streak": 2,
+   "gross_margin": 0.5639,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +21% بهامش 56% — 2/3 فترة سنوي"
+   ],
+   "net_cash": 3243000000,
+   "fcf_quarter": 1912000000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 9.95,
+   "hist_pe_3y": 11.1,
+   "fair_value": 110.11,
+   "gap_pct": 0.039,
+   "auto_score": 2.0,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
+  },
+  {
+   "ticker": "MU",
+   "price": 680.03,
+   "high52": 1212.94,
+   "drawdown": 0.439,
+   "dollar_vol": 26334901554,
+   "name": "Micron Technology, Inc.",
+   "sector": "Technology",
+   "market_cap": 768879427584,
+   "dilution": 0.0044,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 2.5633,
+   "rev_growth_streak": 3,
+   "gross_margin": 0.7396,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +256% بهامش 74% — 3/3 فترة سنوي"
+   ],
+   "net_cash": 33185000000,
+   "fcf_quarter": 32863000000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": null,
+   "hist_pe_3y": 14.3,
+   "fair_value": null,
+   "gap_pct": null,
+   "auto_score": 2.0,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": [
+    "EPS آجل غير معقول مقابل السعر — أُهمل",
+    "لا مرساة تقييم — EPS آجل سالب أو مضاعف تاريخي غير مستقر"
+   ]
+  },
+  {
+   "ticker": "ISRG",
+   "price": 430.44,
+   "high52": 592.85,
+   "drawdown": 0.274,
+   "dollar_vol": 1002036225,
+   "name": "Intuitive Surgical, Inc.",
+   "sector": "Healthcare",
+   "market_cap": 149209317376,
+   "dilution": -0.0051,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.2051,
+   "rev_growth_streak": 2,
+   "gross_margin": 0.6837,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +21% بهامش 68% — 2/3 فترة سنوي"
+   ],
+   "net_cash": 2978100000,
+   "fcf_quarter": 1111000000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 12.48,
+   "hist_pe_3y": null,
+   "fair_value": null,
+   "gap_pct": null,
+   "auto_score": 2.0,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": [
+    "لا مرساة تقييم — EPS آجل سالب أو مضاعف تاريخي غير مستقر"
+   ]
+  },
+  {
+   "ticker": "DASH",
+   "price": 173.28,
+   "high52": 236.93,
+   "drawdown": 0.269,
+   "dollar_vol": 804092742,
+   "name": "DoorDash, Inc.",
+   "sector": "Consumer Cyclical",
+   "market_cap": 75546058752,
+   "dilution": 0.0039,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.2793,
+   "rev_growth_streak": 3,
+   "gross_margin": 0.5297,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +28% بهامش 53% — 3/3 فترة سنوي"
+   ],
+   "net_cash": 1755000000,
+   "fcf_quarter": 787000000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 7.63,
+   "hist_pe_3y": null,
+   "fair_value": null,
+   "gap_pct": null,
+   "auto_score": 2.0,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": [
+    "لا مرساة تقييم — EPS آجل سالب أو مضاعف تاريخي غير مستقر"
+   ]
+  },
+  {
+   "ticker": "RDDT",
+   "price": 104.87,
+   "high52": 258.93,
+   "drawdown": 0.595,
+   "dollar_vol": 607496580,
+   "name": "Reddit, Inc.",
+   "sector": "Communication Services",
+   "market_cap": 20249739264,
+   "dilution": 0.0117,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.694,
+   "rev_growth_streak": 3,
+   "gross_margin": 0.9153,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +69% بهامش 92% — 3/3 فترة سنوي"
+   ],
+   "net_cash": 1326174000,
+   "fcf_quarter": 362568000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 9.1,
+   "hist_pe_3y": null,
+   "fair_value": null,
+   "gap_pct": null,
+   "auto_score": 2.0,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": [
+    "لا مرساة تقييم — EPS آجل سالب أو مضاعف تاريخي غير مستقر"
+   ]
+  },
+  {
+   "ticker": "HUBS",
+   "price": 159.32,
+   "high52": 398.22,
+   "drawdown": 0.6,
+   "dollar_vol": 260705758,
+   "name": "HubSpot, Inc.",
+   "sector": "Technology",
+   "market_cap": 7780625408,
+   "dilution": -0.0707,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.1917,
+   "rev_growth_streak": 3,
+   "gross_margin": 0.8262,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +19% بهامش 83% — 3/3 فترة سنوي"
+   ],
+   "net_cash": 897306000,
+   "fcf_quarter": 162070000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 16.71,
+   "hist_pe_3y": null,
+   "fair_value": null,
+   "gap_pct": null,
+   "auto_score": 2.0,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": [
+    "لا مرساة تقييم — EPS آجل سالب أو مضاعف تاريخي غير مستقر"
+   ]
+  },
+  {
+   "ticker": "CELH",
+   "price": 31.92,
+   "high52": 56.69,
+   "drawdown": 0.437,
+   "dollar_vol": 187006721,
+   "name": "Celsius Holdings, Inc.",
+   "sector": "Consumer Defensive",
+   "market_cap": 7996504576,
+   "dilution": -0.0202,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.8554,
+   "rev_growth_streak": 2,
+   "gross_margin": 0.4677,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +86% بهامش 47% — 2/3 فترة سنوي"
+   ],
+   "net_cash": 32862000,
+   "fcf_quarter": 127692000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 1.67,
+   "hist_pe_3y": null,
+   "fair_value": null,
+   "gap_pct": null,
+   "auto_score": 2.0,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": [
+    "لا مرساة تقييم — EPS آجل سالب أو مضاعف تاريخي غير مستقر"
+   ]
+  },
+  {
+   "ticker": "ALGN",
+   "price": 142.63,
+   "high52": 197.51,
+   "drawdown": 0.278,
+   "dollar_vol": 147245046,
+   "name": "Align Technology, Inc.",
+   "sector": "Healthcare",
+   "market_cap": 10053569536,
+   "dilution": -0.0094,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.009,
+   "rev_growth_streak": 0,
+   "gross_margin": 0.6873,
+   "q3_score": 0.5,
+   "q3_why": [
+    "نمو +1% بهامش 69% — دون العتبة الكاملة (سنوي)"
+   ],
+   "net_cash": 998472000,
+   "fcf_quarter": 137890000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 12.25,
+   "hist_pe_3y": 35.2,
+   "fair_value": 431.06,
+   "gap_pct": 2.022,
+   "auto_score": 1.5,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": [
+    "فجوة +202% مشكوك فيها — تحقق يدوياً"
+   ]
+  },
+  {
+   "ticker": "PINS",
+   "price": 19.58,
+   "high52": 27.57,
+   "drawdown": 0.29,
+   "dollar_vol": 263497556,
+   "name": "Pinterest, Inc.",
+   "sector": "Communication Services",
+   "market_cap": 11229283328,
+   "dilution": -0.1383,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.1579,
+   "rev_growth_streak": 2,
+   "gross_margin": 0.7772,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +16% بهامش 78% — 2/3 فترة سنوي"
+   ],
+   "net_cash": -541989000,
+   "fcf_quarter": 300268000,
+   "runway_quarters": 99,
+   "q4_score": 0.5,
+   "q4_why": [
+    "صافي دَين"
+   ],
+   "fwd_eps": 2.23,
+   "hist_pe_3y": 24.0,
+   "fair_value": 53.4,
+   "gap_pct": 1.727,
+   "auto_score": 1.5,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": [
+    "فجوة +173% مشكوك فيها — تحقق يدوياً"
+   ]
+  },
+  {
+   "ticker": "FSLR",
+   "price": 147.05,
+   "high52": 318.25,
+   "drawdown": 0.538,
+   "dollar_vol": 440072654,
+   "name": "First Solar, Inc.",
+   "sector": "Technology",
+   "market_cap": 15805104128,
+   "dilution": 0.0016,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.2409,
+   "rev_growth_streak": 3,
+   "gross_margin": 0.5793,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +24% بهامش 58% — 3/3 فترة سنوي"
+   ],
+   "net_cash": 1251029000,
+   "fcf_quarter": -197760000,
+   "runway_quarters": 8.0,
+   "q4_score": 0.5,
+   "q4_why": [
+    "مدرج 8 أرباع"
+   ],
+   "fwd_eps": 23.1,
+   "hist_pe_3y": 16.7,
+   "fair_value": 385.2,
+   "gap_pct": 1.62,
+   "auto_score": 1.5,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": [
+    "فجوة +162% مشكوك فيها — تحقق يدوياً"
+   ]
+  },
+  {
+   "ticker": "EPAM",
+   "price": 159.62,
+   "high52": 221.4,
+   "drawdown": 0.279,
+   "dollar_vol": 164130701,
+   "name": "EPAM Systems, Inc.",
+   "sector": "Technology",
+   "market_cap": 8144344576,
+   "dilution": -0.0625,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.1542,
+   "rev_growth_streak": 1,
+   "gross_margin": 0.3126,
+   "q3_score": 0.5,
+   "q3_why": [
+    "نمو +15% بهامش 31% — دون العتبة الكاملة (سنوي)"
+   ],
+   "net_cash": 818845000,
+   "fcf_quarter": 274158000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 14.31,
+   "hist_pe_3y": 25.6,
+   "fair_value": 367.01,
+   "gap_pct": 1.299,
+   "auto_score": 1.5,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
+  },
+  {
+   "ticker": "TER",
+   "price": 215.25,
+   "high52": 483.35,
+   "drawdown": 0.555,
+   "dollar_vol": 949975719,
+   "name": "Teradyne, Inc.",
+   "sector": "Technology",
+   "market_cap": 33605853184,
+   "dilution": -0.0055,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.1313,
+   "rev_growth_streak": 0,
+   "gross_margin": 0.6085,
+   "q3_score": 0.5,
+   "q3_why": [
+    "نمو +13% بهامش 61% — دون العتبة الكاملة (سنوي)"
+   ],
+   "net_cash": 249411000,
+   "fcf_quarter": 378432000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 12.16,
+   "hist_pe_3y": 34.8,
+   "fair_value": 423.19,
+   "gap_pct": 0.966,
+   "auto_score": 1.5,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
+  },
+  {
+   "ticker": "NFLX",
+   "price": 62.34,
+   "high52": 107.79,
+   "drawdown": 0.422,
+   "dollar_vol": 2586079007,
+   "name": "Netflix, Inc.",
+   "sector": "Communication Services",
+   "market_cap": 255988367360,
+   "dilution": -0.0274,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.1585,
+   "rev_growth_streak": 2,
+   "gross_margin": 0.5278,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +16% بهامش 53% — 2/3 فترة سنوي"
+   ],
+   "net_cash": -6938119000,
+   "fcf_quarter": 2883513000,
+   "runway_quarters": 99,
+   "q4_score": 0.5,
+   "q4_why": [
+    "صافي دَين"
+   ],
+   "fwd_eps": 3.76,
+   "hist_pe_3y": 32.3,
+   "fair_value": 121.27,
+   "gap_pct": 0.945,
+   "auto_score": 1.5,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
+  },
+  {
+   "ticker": "FIVE",
+   "price": 165.07,
+   "high52": 262.72,
+   "drawdown": 0.372,
+   "dollar_vol": 235268380,
+   "name": "Five Below, Inc.",
+   "sector": "Consumer Cyclical",
+   "market_cap": 8808249344,
+   "dilution": -0.0019,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.229,
+   "rev_growth_streak": 2,
+   "gross_margin": 0.4705,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +23% بهامش 47% — 2/3 فترة سنوي"
+   ],
+   "net_cash": -1477555000,
+   "fcf_quarter": 142258000,
+   "runway_quarters": 99,
+   "q4_score": 0.5,
+   "q4_why": [
+    "صافي دَين"
+   ],
+   "fwd_eps": 11.49,
+   "hist_pe_3y": 26.8,
+   "fair_value": 307.42,
+   "gap_pct": 0.862,
+   "auto_score": 1.5,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
+  },
+  {
+   "ticker": "DECK",
+   "price": 72.54,
+   "high52": 120.94,
+   "drawdown": 0.4,
+   "dollar_vol": 303864082,
+   "name": "Deckers Outdoor Corporation",
+   "sector": "Consumer Cyclical",
+   "market_cap": 9682637824,
+   "dilution": -0.0609,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.0976,
+   "rev_growth_streak": 2,
+   "gross_margin": 0.6046,
+   "q3_score": 0.5,
+   "q3_why": [
+    "نمو +10% بهامش 60% — دون العتبة الكاملة (سنوي)"
+   ],
+   "net_cash": 670202000,
+   "fcf_quarter": -79120000,
+   "runway_quarters": 15.3,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، مدرج 15 أرباع"
+   ],
+   "fwd_eps": 8.17,
+   "hist_pe_3y": 15.5,
+   "fair_value": 126.8,
+   "gap_pct": 0.748,
+   "auto_score": 1.5,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
+  },
+  {
+   "ticker": "VRT",
+   "price": 176.13,
+   "high52": 375.86,
+   "drawdown": 0.531,
+   "dollar_vol": 1320108770,
+   "name": "Vertiv Holdings, LLC",
+   "sector": "Industrials",
+   "market_cap": 67820691456,
+   "dilution": 0.0065,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.2769,
+   "rev_growth_streak": 3,
+   "gross_margin": 0.3811,
+   "q3_score": 0.5,
+   "q3_why": [
+    "نمو +28% بهامش 38% — دون العتبة الكاملة (سنوي)"
+   ],
+   "net_cash": 156000000,
+   "fcf_quarter": 652200000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 9.87,
+   "hist_pe_3y": 30.5,
+   "fair_value": 301.26,
+   "gap_pct": 0.71,
+   "auto_score": 1.5,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
+  },
+  {
+   "ticker": "NXT",
+   "price": 75.36,
+   "high52": 156.4,
+   "drawdown": 0.518,
+   "dollar_vol": 220140133,
+   "name": "Nextpower Inc.",
+   "sector": "Technology",
+   "market_cap": 11491222528,
+   "dilution": 0.0153,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.2028,
+   "rev_growth_streak": 3,
+   "gross_margin": 0.3113,
+   "q3_score": 0.5,
+   "q3_why": [
+    "نمو +20% بهامش 31% — دون العتبة الكاملة (سنوي)"
+   ],
+   "net_cash": 985386000,
+   "fcf_quarter": 134975000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 5.46,
+   "hist_pe_3y": 22.3,
+   "fair_value": 121.88,
+   "gap_pct": 0.617,
+   "auto_score": 1.5,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
+  },
+  {
+   "ticker": "SF",
+   "price": 62.54,
+   "high52": 87.17,
+   "drawdown": 0.283,
+   "dollar_vol": 92153410,
+   "name": "Stifel Financial Corporation",
+   "sector": "Financial Services",
+   "market_cap": 9333269504,
+   "dilution": -0.016,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.0665,
+   "rev_growth_streak": 1,
+   "gross_margin": 0.9561,
+   "q3_score": 0.5,
+   "q3_why": [
+    "نمو +7% بهامش 96% — دون العتبة الكاملة (سنوي)"
+   ],
+   "net_cash": 639799000,
+   "fcf_quarter": 752922000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 7.02,
+   "hist_pe_3y": 11.6,
+   "fair_value": 81.39,
+   "gap_pct": 0.301,
+   "auto_score": 1.5,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
+  },
+  {
+   "ticker": "FIX",
+   "price": 1153.66,
+   "high52": 2063.66,
+   "drawdown": 0.441,
+   "dollar_vol": 678243543,
+   "name": "Comfort Systems USA, Inc.",
+   "sector": "Industrials",
+   "market_cap": 40361840640,
+   "dilution": 0.0007,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.2952,
+   "rev_growth_streak": 3,
+   "gross_margin": 0.2481,
+   "q3_score": 0.5,
+   "q3_why": [
+    "نمو +30% بهامش 25% — دون العتبة الكاملة (سنوي)"
+   ],
+   "net_cash": 1783594000,
+   "fcf_quarter": 799526000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 67.31,
+   "hist_pe_3y": 21.7,
+   "fair_value": 1461.73,
+   "gap_pct": 0.267,
+   "auto_score": 1.5,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
+  },
+  {
+   "ticker": "UBER",
+   "price": 58.37,
+   "high52": 87.59,
+   "drawdown": 0.334,
+   "dollar_vol": 1264811192,
+   "name": "Uber Technologies, Inc.",
+   "sector": "Technology",
+   "market_cap": 119185588224,
+   "dilution": -0.0138,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.1828,
+   "rev_growth_streak": 3,
+   "gross_margin": 0.4346,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +18% بهامش 43% — 3/3 فترة سنوي"
+   ],
+   "net_cash": -8179000000,
+   "fcf_quarter": 2535000000,
+   "runway_quarters": 99,
+   "q4_score": 0.5,
+   "q4_why": [
+    "صافي دَين"
+   ],
+   "fwd_eps": 4.4,
+   "hist_pe_3y": 15.9,
+   "fair_value": 70.01,
+   "gap_pct": 0.199,
+   "auto_score": 1.5,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
+  },
+  {
+   "ticker": "HOOD",
+   "price": 69.96,
+   "high52": 124.72,
+   "drawdown": 0.439,
+   "dollar_vol": 1521234658,
+   "name": "Robinhood Markets, Inc.",
+   "sector": "Financial Services",
+   "market_cap": 62998368256,
+   "dilution": 0.0001,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.5158,
+   "rev_growth_streak": 3,
+   "gross_margin": 0.8603,
+   "q3_score": 1.0,
+   "q3_why": [
+    "نمو +52% بهامش 86% — 3/3 فترة سنوي"
+   ],
+   "net_cash": -16311000000,
+   "fcf_quarter": 1204000000,
+   "runway_quarters": 99,
+   "q4_score": 0.5,
+   "q4_why": [
+    "صافي دَين"
+   ],
+   "fwd_eps": 3.16,
+   "hist_pe_3y": 25.5,
+   "fair_value": 80.53,
+   "gap_pct": 0.151,
+   "auto_score": 1.5,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
+  },
+  {
+   "ticker": "GEV",
+   "price": 796.68,
+   "high52": 1174.17,
+   "drawdown": 0.321,
+   "dollar_vol": 2820916444,
+   "name": "GE Vernova Inc.",
+   "sector": "Industrials",
+   "market_cap": 210862931968,
+   "dilution": -0.018,
+   "gate_flags": [],
+   "gate_pass": true,
+   "growth_basis": "سنوي",
+   "growth_points": 3,
+   "rev_growth_last": 0.0897,
+   "rev_growth_streak": 0,
+   "gross_margin": 0.2457,
+   "q3_score": 0.5,
+   "q3_why": [
+    "نمو +9% بهامش 25% — دون العتبة الكاملة (سنوي)"
+   ],
+   "net_cash": 13969000000,
+   "fcf_quarter": 5410000000,
+   "runway_quarters": 99,
+   "q4_score": 1.0,
+   "q4_why": [
+    "صافي نقد موجب، تدفق حر موجب"
+   ],
+   "fwd_eps": 26.52,
+   "hist_pe_3y": 33.6,
+   "fair_value": 890.3,
+   "gap_pct": 0.118,
+   "auto_score": 1.5,
+   "manual_pending": [
+    "١ المشكلة",
+    "٢ لماذا الآن",
+    "٥ السور"
+   ],
+   "needs_web_check": [
+    "تأخير إيداع",
+    "ضعف رقابي",
+    "استمرارية المنشأة"
+   ],
+   "notes": []
+  }
+ ],
+ "rejected_by_gate": [
+  {
+   "ticker": "HALO",
+   "name": "Halozyme Therapeutics, Inc.",
+   "flags": [
+    "حقوق مساهمين سالبة"
+   ]
+  },
+  {
+   "ticker": "LVS",
+   "name": "Las Vegas Sands Corp.",
+   "flags": [
+    "حقوق مساهمين سالبة"
+   ]
+  },
+  {
+   "ticker": "LQDA",
+   "name": "Liquidia Corporation",
+   "flags": [
+    "حقوق مساهمين سالبة"
+   ]
+  },
+  {
+   "ticker": "ETSY",
+   "name": "Etsy, Inc.",
+   "flags": [
+    "حقوق مساهمين سالبة"
+   ]
+  },
+  {
+   "ticker": "IT",
+   "name": "Gartner, Inc.",
+   "flags": [
+    "حقوق مساهمين سالبة"
+   ]
+  },
+  {
+   "ticker": "WDC",
+   "name": "Western Digital Corporation",
+   "flags": [
+    "تخفيف ملكية +10.1% سنوياً"
+   ]
+  },
+  {
+   "ticker": "BKNG",
+   "name": "Booking Holdings Inc. Common St",
+   "flags": [
+    "حقوق مساهمين سالبة"
+   ]
+  },
+  {
+   "ticker": "OTIS",
+   "name": "Otis Worldwide Corporation",
+   "flags": [
+    "حقوق مساهمين سالبة"
+   ]
+  },
+  {
+   "ticker": "AZO",
+   "name": "AutoZone, Inc.",
+   "flags": [
+    "حقوق مساهمين سالبة"
+   ]
+  },
+  {
+   "ticker": "LOW",
+   "name": "Lowe's Companies, Inc.",
+   "flags": [
+    "حقوق مساهمين سالبة"
+   ]
+  },
+  {
+   "ticker": "DVA",
+   "name": "DaVita Inc.",
+   "flags": [
+    "حقوق مساهمين سالبة"
+   ]
+  },
+  {
+   "ticker": "WYNN",
+   "name": "Wynn Resorts, Limited",
+   "flags": [
+    "حقوق مساهمين سالبة"
+   ]
+  },
+  {
+   "ticker": "LITE",
+   "name": "Lumentum Holdings Inc.",
+   "flags": [
+    "تخفيف ملكية +26.9% سنوياً"
+   ]
+  },
+  {
+   "ticker": "STX",
+   "name": "Seagate Technology Holdings PLC",
+   "flags": [
+    "تخفيف ملكية +5.3% سنوياً"
+   ]
+  },
+  {
+   "ticker": "SNPS",
+   "name": "Synopsys, Inc.",
+   "flags": [
+    "تخفيف ملكية +3.0% سنوياً"
+   ]
+  },
+  {
+   "ticker": "HONA",
+   "name": "Honeywell Aerospace Inc.",
+   "flags": [
+    "حقوق مساهمين سالبة"
+   ]
+  },
+  {
+   "ticker": "DOCN",
+   "name": "DigitalOcean Holdings, Inc.",
+   "flags": [
+    "تخفيف ملكية +28.2% سنوياً"
+   ]
+  },
+  {
+   "ticker": "WING",
+   "name": "Wingstop Inc.",
+   "flags": [
+    "حقوق مساهمين سالبة"
+   ]
+  },
+  {
+   "ticker": "CYTK",
+   "name": "Cytokinetics, Incorporated",
+   "flags": [
+    "حقوق مساهمين سالبة",
+    "تخفيف ملكية +13.2% سنوياً"
+   ]
+  },
+  {
+   "ticker": "ORCL",
+   "name": "Oracle Corporation",
+   "flags": [
+    "تخفيف ملكية +5.3% سنوياً"
+   ]
+  },
+  {
+   "ticker": "AEIS",
+   "name": "Advanced Energy Industries, Inc",
+   "flags": [
+    "تخفيف ملكية +6.2% سنوياً"
+   ]
+  },
+  {
+   "ticker": "NRG",
+   "name": "NRG Energy, Inc.",
+   "flags": [
+    "تخفيف ملكية +10.3% سنوياً"
+   ]
+  },
+  {
+   "ticker": "PCG",
+   "name": "Pacific Gas & Electric Co.",
+   "flags": [
+    "تخفيف ملكية +36.6% سنوياً"
+   ]
+  },
+  {
+   "ticker": "SGI",
+   "name": "Somnigroup International Inc.",
+   "flags": [
+    "تخفيف ملكية +9.7% سنوياً"
+   ]
+  },
+  {
+   "ticker": "IESC",
+   "name": "IES Holdings, Inc.",
+   "flags": [
+    "تخفيف ملكية +6.4% سنوياً"
+   ]
+  },
+  {
+   "ticker": "JEF",
+   "name": "Jefferies Financial Group Inc.",
+   "flags": [
+    "تخفيف ملكية +11.3% سنوياً"
+   ]
+  },
+  {
+   "ticker": "MOG-A",
+   "name": "Moog Inc.",
+   "flags": [
+    "تخفيف ملكية +5.3% سنوياً"
+   ]
+  },
+  {
+   "ticker": "DELL",
+   "name": "Dell Technologies Inc.",
+   "flags": [
+    "حقوق مساهمين سالبة"
+   ]
+  },
+  {
+   "ticker": "CEG",
+   "name": "Constellation Energy Corporatio",
+   "flags": [
+    "تخفيف ملكية +12.6% سنوياً"
+   ]
+  },
+  {
+   "ticker": "MLM",
+   "name": "Martin Marietta Materials, Inc.",
+   "flags": [
+    "تخفيف ملكية +17.9% سنوياً"
+   ]
+  },
+  {
+   "ticker": "MRVL",
+   "name": "Marvell Technology, Inc.",
+   "flags": [
+    "تخفيف ملكية +5.9% سنوياً"
+   ]
+  },
+  {
+   "ticker": "BE",
+   "name": "Bloom Energy Corporation",
+   "flags": [
+    "تخفيف ملكية +5.5% سنوياً"
+   ]
+  },
+  {
+   "ticker": "COHR",
+   "name": "Coherent Corp.",
+   "flags": [
+    "تخفيف ملكية +5.1% سنوياً"
+   ]
+  },
+  {
+   "ticker": "CDE",
+   "name": "Coeur Mining, Inc.",
+   "flags": [
+    "تخفيف ملكية +59.2% سنوياً"
+   ]
+  },
+  {
+   "ticker": "VIAV",
+   "name": "Viavi Solutions Inc.",
+   "flags": [
+    "تخفيف ملكية +6.3% سنوياً"
+   ]
+  },
+  {
+   "ticker": "BROS",
+   "name": "Dutch Bros Inc.",
+   "flags": [
+    "تخفيف ملكية +8.6% سنوياً"
+   ]
+  },
+  {
+   "ticker": "SM",
+   "name": "SM Energy Company",
+   "flags": [
+    "تخفيف ملكية +105.5% سنوياً"
+   ]
+  },
+  {
+   "ticker": "PNFP",
+   "name": "Pinnacle Financial Partners, In",
+   "flags": [
+    "تخفيف ملكية +94.6% سنوياً"
+   ]
+  },
+  {
+   "ticker": "HBAN",
+   "name": "Huntington Bancshares Incorpora",
+   "flags": [
+    "تخفيف ملكية +28.6% سنوياً"
+   ]
+  },
+  {
+   "ticker": "NLY",
+   "name": "Annaly Capital Management Inc.",
+   "flags": [
+    "تخفيف ملكية +11.0% سنوياً"
+   ]
+  }
+ ]
+}
