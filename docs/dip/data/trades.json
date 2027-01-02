@@ -16,12 +16,12 @@
    "pct": -55.9
   }
  },
- "updated": "2027-01-01T02:04Z",
+ "updated": "2027-01-02T01:37Z",
  "trades": [
   {
    "symbol": "SPY",
    "entry_date": "2019-03-06",
-   "entry": 246.68,
+   "entry": 246.67,
    "kind": "backfill",
    "status": "closed",
    "exit_date": "2019-03-11",
